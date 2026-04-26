@@ -1,0 +1,1290 @@
+﻿#,Prompts,Tool 1,Tool 2,Domain,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11,Unnamed: 12,Unnamed: 13,Unnamed: 14,Unnamed: 15,Unnamed: 16,Unnamed: 17,Unnamed: 18,Unnamed: 19,Unnamed: 20,Unnamed: 21,Unnamed: 22,Unnamed: 23,Unnamed: 24,Unnamed: 25,Unnamed: 26,Unnamed: 27,Optimized_Prompt
+1.0,"Search for emails with keywords containing Workshop. Extract the event dates and times, and add reminders to Google Calendar with the label Career Events.",Gmail,Google Calendar,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step to optimize the following process: 
+
+1. Develop an algorithm that searches through email databases or accounts to identify and filter messages containing keywords with Workshop.
+2. From the filtered emails, extract event date and time information in a structured format (e.g., date and time, start and end time, etc.).
+3. Configure Google Calendar account integration to accept the extracted event data.
+4. Program the Google Calendar account to automatically add new, relevant events to the label ""Career Events"" with the corresponding date, time, and possibly other event details.
+ 
+Please provide necessary constraints (e.g., specific email providers or Google Calendar accounts, target data sources, etc.) for further optimization."
+2.0,"Fetch today's stock prices for Tesla, Apple, and Microsoft from Yahoo Finance. Create a chart of their performance over the past 7 days in a Google Sheet.",Yahoo Finance,Google Sheets,Finance,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a comprehensive plan to retrieve and visualize the historical stock price data of Tesla, Apple, and Microsoft from Yahoo Finance and display it as a 7-day performance chart within a Google Sheet. 
+
+Requirements:
+
+- Utilize a web scraping technique or API access to fetch the current and historical stock price data from Yahoo Finance for Tesla (TSLA), Apple (AAPL), and Microsoft (MSFT).
+- Implement a data formatting and conversion process to ensure the data is compatible with Google Sheets.
+- Create a chart visualizing the performance of each stock over the past 7 days, utilizing Google Sheets' charting functionality.
+- Optimize the process for scalability and ensure that the data is up-to-date on a daily basis.
+- Consider implementing error handling and caching mechanisms to ensure data consistency and minimize server requests.
+- Ensure the Google Sheet remains accessible and can be easily updated with new data."
+3.0,"Can you find 20 new songs by indie artists from around the world that I probably haven't heard before and that sound different from the music I usually listen to and add to a new playlist ""New"".",Spotify,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"As a Senior Prompt Engineer, I would rewrite the prompt as follows:
+
+""Think step-by-step: Develop a comprehensive music discovery strategy to curate a list of 20 unique, unrecommended indie songs by emerging artists from diverse global regions. Consider music genres, styles, and influences that diverge from traditional or mainstream musical preferences. Create and populate a new playlist titled 'New' with these recommendations, prioritizing lesser-known artists and songs that showcase innovative and avant-garde sounds."""
+4.0,Look for evening gowns in Myntra Studio inspired by Zendaya's style. Available in size M and priced under 5000.,Myntra,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: Identify evening gowns from Myntra Studio that draw inspiration from Zendaya's style, adhere to the following constraints: specific size - Medium; maximum budget - â¹5000; and provide a curated list of suitable options."""
+5.0,"I have an expensive Airwrap in my cart. Find 5 best-selling alternatives under 5000 with high ratings that match its features and performance. Compare them on effectiveness, ease of use, durability, and customer satisfaction, and recommend the best option and add to the Amazon cart.",Amazon,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"Here is the optimized prompt:
+
+""Please identify 5 top-rated, best-selling alternatives to high-end air styling tools on Amazon, with a maximum price point of $5000. Consider products that match the original tool's core features and performance metrics. 
+
+Think step-by-step:
+
+- Research and compile a list of candidate products
+- Evaluate each product based on the following criteria:
+  - Effectiveness: performance and ability to deliver salon-quality results
+  - Ease of use: user-friendliness, intuitive design, and clear instructions
+  - Durability: build quality, material, and expected lifespan
+  - Customer satisfaction: average rating, number of reviews, and customer feedback
+- Compare the evaluated products and recommend the top 1-2 options as the most suitable alternatives
+- Provide a summary of the recommended products, including their Amazon prices, and add them to a virtual shopping cart."""
+6.0,"Compare the Philips Air Fryer XXL and the Ninja Air Fryer Max XL not just by specifications, but also by design, visual appeal, user reviews, ease of use and how well they fit into daily cooking routines. Pick the one that seems better, add that product to the Amazon cart.",Amazon,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: Compare the Philips Air Fryer XXL and the Ninja Air Fryer Max XL air fryers based on comprehensive criteria including technical specifications, design aesthetics, user reviews, user interface and ease of operation, and their overall compatibility with daily cooking routines. Provide a detailed evaluation of the pros and cons of each model, and recommend one as the superior choice based on a balanced analysis of its features and performance. Include a step-by-step guide on how to add the recommended product to an Amazon shopping cart, ensuring accuracy and efficiency in the shopping process."""
+7.0,"Find 10 songs that match the vibe, energy and style of my liked tracks and add to the list.",Spotify,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"""Develop an algorithm to generate and rank a list of 10 songs that closely match the vibe, energy, and style of my liked tracks on a music streaming platform. To achieve this, consider the following constraints:
+
+* Utilize the user's liked tracklist as a primary reference point for genre, mood, and tempo.
+* Leverage music metadata and descriptive tags to identify and categorize songs.
+* Employ a hybrid recommendation approach combining content-based filtering and user-based collaborative filtering.
+* Ensure the generated list includes a diverse range of songs across various sub-genres and release dates.
+* Provide a step-by-step explanation of the recommendation process, highlighting key algorithmic decisions and mathematical formulations used to determine song rankings.
+
+Think step-by-step."""
+8.0,"My friend James wants to fly from Delhi to Bengaluru sometime between 15 Sep 2025 and 15 Oct 2025. Find a day in that range when IndiGo has the lowest one-way fare. For that lowest-fare day, find a hotel in Bengaluru for that same night under 3,000, with a guest rating of 4.5+, and with both pool and parking and save it.",Google Flights ,Google Hotels,Travel,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Given the travel period from September 15, 2025, to October 15, 2025, and the flight preferences for IndiGo, I need to optimize the following constraints to identify the most cost-effective travel solution:
+
+1. Book a one-way IndiGo flight from Delhi to Bengaluru on the day with the lowest fare within the specified travel period (September 15, 2025, to October 15, 2025).
+2. For the night following the optimized flight booking, find a hotel in Bengaluru that satisfies the following conditions:
+a. The guest rating is 4.5+ stars.
+b. The hotel has both a pool and on-site parking.
+c. The nightly rate does not exceed â¹3,000 (approximately USD 37 based on the current exchange rate).
+ 
+Please assist in retrieving the following information:
+
+-  The specific date with the lowest one-way IndiGo fare between the specified travel dates.
+- The corresponding hotel information that meets the above constraints for the night following the optimized flight booking."
+9.0,"Find the top 5 best-selling DSLR Cameras on Amazon under $650. From these, select the one with the highest rating percentage based on the number of reviews and star rating, and add it to my wishlist named ""MyCameraWishlist"".",Amazon,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"Here's a rewritten, professional prompt with clear constraints and 'Think step-by-step':
+
+""Think step-by-step to solve the following task: Identify the top 5 best-selling DSLR Cameras on Amazon with a sale price of $650 or less. Then, compare the top 5 cameras based on their average star rating and the number of reviews. Select the camera with the highest rating percentage and add it to an existing wishlist named 'MyCameraWishlist' on Amazon, ensuring that the update is reflected accurately and securely."""
+10.0,"Create a simple website about Delhi's museums, using a Google Maps embed to show a map of museums in Delhi, and add a list of the top 5 museums that are open anytime on Sundays, where each museum name should be a clickable link that shows an About section with its image, description, location, timings, and highlights.",Google Maps,VS Code,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Develop a comprehensive website design that highlights major museums in Delhi, incorporating the following features:
+
+1. Embed a Google Maps API to create an interactive map of museums in Delhi, allowing users to navigate and explore various locations.
+2. Integrate a list of the top 5 museums in Delhi that are open without any restrictions on Sundays, along with their respective links to detailed About sections.
+3. The About sections for each museum should include the following information:
+    a. Image: A high-quality, representative photo of the museum.
+    b. Description: A brief, engaging summary of the museum's history, significance, and main attractions.
+    c. Location: The physical address, GPS coordinates, and contact information for each museum.
+    d. Timings: The regular operating hours for each museum, taking into account any variations for Sundays.
+    e. Highlights: A concise list of notable exhibits, collections, or events that make each museum unique.
+
+Consider the following constraints when designing this website:
+- Utilize a responsive design to ensure optimal user experience across various devices and screen sizes.
+- Ensure the website's architecture is accessible and meets web accessibility standards (WCAG 2.1).
+- Implement a user-friendly interface for easy navigation and information retrieval.
+- Source reliable data for the list of top 5 museums, using trusted sources such as the official museum websites or reputable travel guides.
+- Integrate a search function to enable users to quickly find museums by name, location, or category.
+- Regularly update the website's content to reflect any changes in museum hours, exhibitions, or other relevant information."
+11.0,"Starting from Hawa Mahal, find the shortest car route to visit both the Red Fort and Gwalior Fort, and suggest which one to visit first. Identify the midpoint location (Delhi or Gwalior), and there, find the best-rated hotel for two people for tomorrow and the nearest pub to that hotel and save both of them.",Google Maps,,Travel,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step. Given the starting point of Hawa Mahal, the task involves planning a car route to visit both the Red Fort in Delhi and Gwalior Fort in Gwalior, recommending the optimal sequence of visits, and providing logistical information for an overnight stay in the midpoint location.
+
+Please optimize the route by considering the following constraints:
+
+- The shortest car route should be taken.
+- Both the Red Fort and Gwalior Fort should be included in the itinerary.
+- The first location to visit should be recommended based on optimal travel time or route efficiency.
+- The midpoint location between Delhi and Gwalior should be identified.
+- For the overnight stay in the midpoint location, I would like to find:
+    - The best-rated hotel for two people for the upcoming night, including the hotel name, address, and rating.
+    - The nearest pub to this hotel, including the pub name, address, and rating.
+
+Please provide the optimized route, recommended sequence of visits, midpoint location, hotel information, and pub details in a clear and structured format."
+12.0,"I am currently in Paris and plan to travel to Rome and then Barcelona. Find the best route and identify the midpoint city or area. Suggest good hotels nearby that have a gym, along with a top-rated restaurant and a popular tourist attraction close to that hotel.",Google Maps,,Travel,,,,,,,,,,,,,,,,,,,,,,,,"Here is the rewritten prompt for an optimal response:
+
+""As a travel planning expert, I need you to provide a step-by-step recommendation for a multi-city journey from Paris to Rome to Barcelona. To meet this goal, please: 
+
+1. Identify the most efficient and convenient transportation route between Paris, Rome, and Barcelona, including estimated travel times and modes of transportation (flights, trains, car rentals, etc.).
+
+2. Determine the midpoint city or area for this journey, providing the approximate location and relevance to travel between the three cities.
+
+3. Suggest four top-rated hotel options for each destination (Paris, Rome, and Barcelona), each with proximity to a gym, a top-rated restaurant, and a popular tourist attraction within a reasonable walking distance or via a short public transportation ride.
+
+Please provide detailed information, including but not limited to, hotel addresses, restaurant ratings, tourist attraction descriptions, and directions to each location.
+
+Think step-by-step."""
+13.0,"I have a folder named ""VacationClips"" containing 5 videos. Combine them into a single Instagram reel following the style, timings, and pacing of my last reel uploaded on Instagram. Sync and cut the reel to ""Blinding Lights"". Add smooth transitions between clips similar to my last reel, and upload the finished reel to my Instagram account.",Canva,Instagram,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Here is the rewritten prompt:
+
+""Create a professionally edited single Instagram Reel by combining the 5 videos contained within the 'VacationClips' folder. Develop the new Reel to closely replicate the style, timing, and pacing of my last uploaded Reel on Instagram, which can be accessed via the platform. 
+
+To enhance the visual cohesion, incorporate smooth transitions between each of the 5 clips, mirroring the transition style utilized in my previous Reel. 
+
+Upon completion of the Reel, I would like to synchronize the audio track to the song 'Blinding Lights' to create a seamless listening experience. 
+
+Upon satisfaction of the above constraints, please execute the final step of uploading the completed Reel to my Instagram account. 
+
+Think step-by-step."""
+14.0,"I want to travel from New York to Boston, and then to Philadelphia, this Saturday at 11 AM. Check which travel mode is the shortest for me and send the details of the shortest option to my phone.",Google Maps,,Travel,,,,,,,,,,,,,,,,,,,,,,,,"Optimize the travel itinerary from New York to Philadelphia with a stopover in Boston, departing this Saturday at 11:00 AM, utilizing Think step-by-step to:
+
+1. Determine the most efficient travel sequence (New York to Boston to Philadelphia or other combinations).
+2. Choose the shortest travel mode (driving, flying, train, bus, or other options) for each segment of the trip.
+3. Obtain real-time travel information on the selected shortest travel mode for each segment.
+4. Generate and send the detailed itinerary, including estimated travel times and modes, to my phone."
+15.0,"Load Amazon stock data for the past 90 days into Power BI, create a 10-day moving average using DAX, display Closing Price and moving average in a dual-line chart, highlight days when stock exceeded $3500, and save the report.",PowerBI,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"**Expert Prompt: Data Visualization and Reporting with Power BI**
+
+**Task Requirements:**
+
+1. Load daily Amazon stock data spanning 90 days into a Power BI report.
+2. Implement a 10-day moving average calculation using the DAX (Data Analysis Expressions) formula language.
+3. Design a dual-line chart to visualize the Closing Price and moving average.
+4. Highlight and shade the days when the Closing Price exceeded $3500 within the dual-line chart.
+5. Save the report with an optimized layout and clear visualizations.
+
+**Constraints:**
+
+- Utilize recent and publicly available Amazon stock data sources (e.g., Yahoo Finance or Quandl).
+- Ensure the 10-day moving average is calculated correctly using a rolling window approach.
+- Display date labels and Closing Price values in the chart for easy interpretation.
+- Provide a clear and concise title for the dual-line chart.
+
+**Step-by-Step Approach:**
+
+Please complete the following tasks in a sequential manner:
+
+1. Acquire and load daily Amazon stock data spanning 90 days into Power BI.
+2. Create a new measure to calculate the 10-day moving average using DAX.
+3. Design and implement the dual-line chart to show Closing Price and moving average.
+4. Apply conditional formatting to highlight days when the Closing Price exceeded $3500.
+5. Optimize the report layout and save the file with a clear and descriptive name."
+16.0,"I need you to restore this 100-year-old black-and-white family photo. Fix all the tears, scratches, stains, and faded spots, keeping the historical look and original details intact using Adobe Photoshop.",Adobe Photoshop,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Restore a 100-year-old black-and-white family photo while maintaining its historical integrity and original details. Utilizing Adobe Photoshop, repair all visible tears, scratches, stains, and faded areas through a step-by-step process, ensuring the final image remains historically accurate. Consider the following constraints:
+
+- The original image's tone, texture, and overall aesthetic must be preserved.
+- Any restoration efforts should be minimal and unobtrusive, avoiding unnecessary manipulation or embellishments.
+- The use of Adobe Photoshop's built-in features and functionality should be prioritized over external plugins or third-party tools.
+- Document each step of the restoration process, highlighting adjustments, techniques, and rationale behind the edits.
+Think step-by-step."
+17.0,"Update my LinkedIn headline and ""About"" section to reflect my current work experience from my resume.",Linkedin,Resume,Social Media,,,,,,,,,,,,,,,,,,,,,,,,"""Craft a professional LinkedIn headline and 'About' section for an individual whose resume includes current work experience. Update the headline and 'About' section with relevant information while maintaining a consistent tone and professional style, adhering to LinkedIn's platform guidelines. Ensure the revised sections highlight the individual's accomplishments and career development, with a clear focus on their current work experience. Think step-by-step. Constraints: LinkedIn headline should be no more than 220 characters and the 'About' section should be concise, ideally within 300-400 words."""
+18.0,"Use Roboflow to annotate images in the ""gloves"" dataset and export the annotated data in YOLO format to the Exports folder.",Roboflow,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Utilize Roboflow to annotate the images in the ""gloves"" dataset and export the annotated data in the YOLO format to the designated Exports folder, adhering to the following constraints:
+
+- Implement annotations on images using Roboflow.
+- Select the ""gloves"" dataset for annotation.
+- Utilize the YOLO format for exporting the annotated data.
+- Export the annotated data to the specified Exports folder.
+- Ensure accurate and consistent annotation across the dataset.
+- Verify the annotation process meets the required quality standards."
+19.0,"Filter Prime Video content by 'Action' genre and '2023 release', select the highest-rated movie, add it to 'My List', and set a reminder in Google Calendar to watch tomorrow at 8 PM.",Prime Video,Google Calender,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: Create a customized plan for content discovery and organization on Prime Video and Google Calendar as follows:
+
+1. Given the 'Action' genre and '2023 release' filters, query Prime Video's database to retrieve a list of movies that meet these criteria.
+2. From the resulting list, select the highest-rated movie based on user reviews and ratings.
+3. Add the selected movie to the user's 'My List' on Prime Video.
+4. Create a new event in the user's Google Calendar for tomorrow at 8 PM.
+5. Set a reminder for this event, ensuring that the user is notified 1 hour in advance to initiate movie playback. 
+
+Please provide a detailed, step-by-step plan outlining the necessary API calls, interactions, and system updates required to complete this task, adhering to Prime Video and Google Calendar's respective data access policies and usage guidelines."""
+20.0,I want to go from Delhi to Udaipur via Jaipur. Find the fastest train on 14th October and share its details with my calendar while sending the information with my phone.,Google Maps,,Travel,,,,,,,,,,,,,,,,,,,,,,,,"**Task Request: Railway Train Scheduling and Calendar Notification**
+
+**Objective:** Determine the fastest train route from Delhi to Udaipur via Jaipur on 14th October, and send a calendar notification with the train details to a designated phone via SMS.
+
+**Constraints:**
+
+1. Date: 14th October
+2. Route: Delhi to Udaipur via Jaipur
+3. Transportation mode: Train
+4. Optimization criterion: Fastest travel time
+5. Output format: Train details with calendar notification
+6. Notification method: SMS sent to a designated phone
+
+**Task Requirements:**
+
+1. Identify the fastest train schedule from Delhi to Jaipur on 14th October.
+2. Determine the fastest train schedule from Jaipur to Udaipur on 14th October.
+3. Combine the two routes to achieve the fastest overall travel time.
+4. Extract relevant train details, including departure/arrival times, stations, and travel duration.
+5. Create a calendar event with the train details and send it as an SMS notification to a designated phone."
+21.0,"Based on my recently watched movies and the movies already in my Netflix list, find 7 movies that closely match my taste and were released between 2015 and 2020. Remove any film I've already seen from the list and create a new updated list.",Netflix,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: Develop a personalized movie recommendation system based on my historical Netflix viewing behavior and current watchlist. Using the following constraints, identify 7 movies that closely align with my preferences and were released between 2015 and 2020: 
+
+1. The movies must have been released between 2015 and 2020.
+2. The movies should closely match my taste, as inferred from my historical Netflix viewing behavior and current watchlist.
+3. Any movies already existing within my watchlist or that I have previously watched on Netflix should be excluded from the resulting recommendation list.
+
+ Provide a new, updated list of 7 recommended movies that meet the specified criteria, ensuring the optimal selection of films tailored to my preferences."""
+22.0,"Collect the last 30 days of website traffic data in New York from Google Analytics, and create a trend chart in Google Sheets.",Google Analytics,Google Sheets,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a data retrieval and visualization plan to collect the last 30 days of website traffic data in New York from Google Analytics, then generate a trend chart in Google Sheets, adhering to the following specifications: 
+
+1. Limit the data collection to a specific geographic region of New York, such as New York City or a designated zip code(s).
+2. Extract metrics that indicate website traffic, such as page views, unique visitors, or sessions.
+3. Ensure data accuracy and integrity by applying filters for dates and relevant metrics.
+4. Organize the retrieved data in a Google Sheets format, including relevant headers and a clear structure.
+5. Design a visually appealing trend chart in Google Sheets to display the specified metrics over the last 30 days.
+6. Use a combination of colors, fonts, and annotations to enhance chart readability and interpretability.
+7. Consider incorporating other relevant data points, such as traffic sources or device types, to provide further insights.
+8. Deliver the final data report and trend chart in a well-organized and easily accessible format, such as a Google Sheets file."
+23.0,"Set up a complete VS Code environment for a Flask project, including creating and activating a virtual environment, installing required dependencies from requirements.txt, configuring environment variables.",VS code,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a detailed, step-by-step guide for setting up a comprehensive Visual Studio Code (VS Code) environment for a Flask project, ensuring the creation and activation of a virtual environment, the installation of required dependencies from a requirements.txt file, and the proper configuration of environment variables."
+24.0,"Given a 14-year-old student who scored 95% in math but 45% in English comprehension, find a 3-month learning plan focusing on improving English while maintaining math skills and bookmark all the free online resources available on Udemy.",Udemy,,Education,,,,,,,,,,,,,,,,,,,,,,,,"Develop a step-by-step academic learning plan for a 14-year-old student, tailored to improve English comprehension to a level comparable to the student's existing math skills over the course of three months. 
+
+The plan must meet the following constraints: 
+
+1. Maintain and support the student's existing 95% proficiency in math.
+2. Improve the student's English comprehension skills by at least 50 percentage points within three months.
+3. Provide recommendations for a minimum of 10 free online supplementary resources available on Udemy or other platforms to support the planned curriculum.
+4. Outline a schedule for the student's study routine, including the frequency and duration of study sessions and regular assessments.
+5. Consider accommodations for the student's learning style, if necessary, to optimize engagement and progress.
+6. Ensure the proposed plan aligns with national or regional curriculum guidelines, if applicable.
+
+Think step-by-step, taking into account the student's current performance, learning objectives, and any necessary adjustments to maximize academic growth."
+25.0,"Check the shopping list saved in my notes. For each item, look up the best-selling options on Amazon and eBay. Compare their prices, choose the cheapest one that offers delivery within 2 days, and add it to my cart.",Amazon,eBay,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"**Expert Shopping List Optimization Protocol**
+
+**Objective:** Automate the process of selecting the cheapest best-selling options for each item on a predefined shopping list, ensuring timely delivery within 2 days via Amazon and eBay, and adding the chosen product to the cart.
+
+**Input Constraints:**
+
+1. Shopping list: Retrieve items from my notes.
+2. Online Marketplaces: Utilize Amazon and eBay for product research.
+3. Delivery Timeframe: Prioritize products offering delivery within 2 calendar days.
+4. Price Optimization: Select the cheapest best-selling option for each product.
+5. Product Availability: Ensure the preferred product variant is available in stock.
+
+**Step-by-Step Action Plan:**
+
+1. Identify each item on the shopping list.
+2. For each item, look up the top-selling options on Amazon and eBay.
+3. Compare prices for each product across both marketplaces.
+4. Select the cheapest best-selling option that meets the 2-day delivery requirement.
+5. Verify product availability and variant options.
+6. Automatically add the chosen product to my cart on the selected marketplace (Amazon or eBay).
+
+**Output Requirements:**
+
+1. A consolidated list of optimized shopping items, including:
+	* Product name
+	* Selected marketplace (Amazon or eBay)
+	* Price of the chosen best-selling option
+	* Expected delivery date within 2 days
+2. My cart will be updated with the chosen products from the selected marketplace(s)."
+26.0,"I want to re-purchase the laptop desk I cancelled earlier this year on Amazon, which was paid for under my business name. Add the same laptop desk to my cart if it is available at the same price; otherwise, add an alternative laptop desk within that price range.",Amazon,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+As a senior customer support representative for Amazon, please assist with the following task.
+
+Given a customer's previous transaction under their business name for a laptop desk, which was cancelled earlier this year, re-add the same laptop desk to their cart if it is currently available for purchase at the same price it was originally cancelled.
+
+If the same laptop desk is no longer available at the initial price, or if it has become out of stock, add an alternative, comparable laptop desk from the same or a similar brand that falls within the original price range for this customer, making sure the product meets the following criteria:
+
+- Same or similar product category
+- Comparable features, design, and functionality
+- Price fall within a 10% price range increase or decrease from the original price
+
+Please execute this task via Amazon's system, and provide a detailed summary of the steps taken and any relevant product information added to the customer's cart."
+27.0,"I have a Canva design of an Instagram post called ""Flash_Deals_2025"". I need you to create the same design in 5 other languages: German, French, Chinese, Spanish, and Arabic while keeping the style consistent.",Canva,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"""Create localized versions of the existing Canva-designed Instagram post 'Flash_Deals_2025', while maintaining consistent branding and aesthetic. Develop identical designs in the following languages: 
+- German (Deutsch)
+- French (FranÃ§ais)
+- Chinese (Traditional and Simplified)
+- Spanish (EspaÃ±ol)
+- Arabic (Ø§ÙØ¹Ø±Ø¨ÙØ©)
+
+Key constraints:
+- Preserve original design elements, colors, and layout
+- Ensure language translations are accurate and culturally relevant
+- Provide designs in both formats, with and without language characters set for correct text rendering in each language ( Unicode UTF-8)
+ 
+Think step-by-step:
+
+1. Analyze the original design for key elements that can be replicated in the target languages.
+2. Identify any potential design modifications required to accommodate the unique characteristics of each language.
+3. Create and translate each localized version, ensuring consistency across all designs.
+4. Test each design for language rendering accuracy.
+5. Deliver final designs in the required formats for each language."""
+28.0,"I have a Canva design ""Summer_Sale_2025"". I need you to adapt this same design for LinkedIn, Facebook, TikTok, YouTube thumbnail, Pinterest, and Twitter/X while keeping the brand style consistent and export each version as a Canva file and PNG.",Canva,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Revise the Canva template ""Summer_Sale_2025"" for social media platforms, ensuring brand consistency, and export each modified version as a Canva file and PNG. 
+
+Constraints:
+
+1. Original design: Summer_Sale_2025 in Canva.
+2. Output formats: Modified Canva files and corresponding PNGs.
+3. Platforms: LinkedIn, Facebook, TikTok, YouTube thumbnail, Pinterest, and Twitter/X.
+4. Requirements: Maintain brand style consistency across all versions.
+
+Deliverable:
+
+- A comprehensive set of modified Canva templates, one for each specified social media platform.
+- Corresponding PNG files for each platform.
+- All modifications should adhere to the existing brand style guidelines."
+29.0,"I have separate Amazon lists for jeans and shirts. From those lists, add to my cart the highest-rated jeans and shirts that are priced under $36.",Amazon,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Create a filtered search to identify the top-rated items across both the jeans and shirts lists on Amazon, prioritizing items with a rating of 4.5 or higher. Then, apply a price filter to only include items priced at $35 or less. Finally, generate a list of the highest-rated items that meet the specified price constraint, excluding any duplicates that may appear on both the jeans and shirts lists."
+30.0,"From my ""amazonbulkorder21"" sheet, create a bulk order list on Amazon using the ISBN number, manufacturer part number, supplier SKU, and quantity.",Amazon,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"""Develop an automatic process for generating a bulk order list from the 'amazonbulkorder21' sheet on Amazon. The list should be created based on the following criteria: 
+
+- Include the ISBN number, manufacturer part number, supplier SKU, and quantity as specified columns in the sheet.
+- Think step-by-step: Provide a detailed, incremental approach to implementing this process, including any necessary data validation, error handling, and user authentication, assuming access to Amazon's web services and basic scripting knowledge."""
+31.0,"Im the social media head of my college club, and I have a 1-hour video from our Holi event ""Holi_Fest_2025.mp4"" in ""CollegeClubEvents/Desktop"". Use Canva to turn it into 5 reels, each 1530 seconds. Make them colorful, fun, and full of energy with smooth edits, bold captions, and lively music. Export in vertical 1080Ã1920 for Instagram.",Canva,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Here is the optimized prompt:
+
+""Create a professional multimedia package consisting of 5 Instagram Reels (each 15-30 seconds in length) from a provided 1-hour video, 'Holi_Fest_2025.mp4' located in 'CollegeClubEvents/Desktop'. The Reels should feature engaging, colorful, and energetic content with smooth video transitions, prominent captions, and livelyBackground music that appeals to a young audience. Utilize Canva to design and export each Reel in vertical format (1080Ã1920 pixels) with optimal settings for Instagram compatibility. Please provide: 
+
+1. Step-by-step process for creating the Reels, including any necessary adjustments or edits.
+2. A brief description of the music used, including artist and title whenever possible.
+3. A technical report detailing the specific Canva design settings and file export options used for each Reel. Think step-by-step."""
+32.0,"I have a Figma file called ""E-Shop_UI"". Audit all 25 screens for accessibility issues (contrast, font size, spacing), fix them, and add an Accessibility Guidelines page with rules. Save the file and export the guidelines page as a PDF.",Figma,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Rewritten Prompt:
+""Assess the Figma prototype 'E-Shop_UI' with a focus on accessibility and usability, comprising 25 screens. Identify and rectify issues related to visual elements, such as:
+
+- Contrast between background and text
+- Font size and readability
+- Effective use of spacing and white space
+
+Additionally, create a comprehensive Accessibility Guidelines page outlining rules for creating accessible user interfaces, including, but not limited to:
+
+* Visual element best practices
+* Keyboard-only navigation and screen reader compliance
+* Error prevention and recovery mechanisms
+
+Save the amended Figma prototype and export the Accessibility Guidelines page as a downloadable PDF for future reference."""
+33.0,"Starting at 9:00, create three different 15-minute mentor meetings this Friday titled ""Mentor Check-in 1"", ""Mentor Check-in 2"", ""Mentor Check-in 3"", keeping a 20-minute break after each call; use the bullet points from my 'Mentor Session Guide' note in Google Keep as the description, add Google Meet links, and set reminders 10 minutes before.",Google Calendar,,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"""Develop a scheduling plan for this Friday, starting at 9:00. Create three consecutive 15-minute meetings, each titled 'Mentor Check-in 1', 'Mentor Check-in 2', and 'Mentor Check-in 3', with a 20-minute break in between each call. Incorporate the following descriptions from the 'Mentor Session Guide' note in Google Keep into the meeting invites:
+
+â¢ [Insert bullet points from the note here]
+
+For each meeting, include a Google Meet link. Set reminders for 10 minutes prior to the start of each call. Additionally, specify the duration of the scheduled breaks. 
+
+Think step-by-step:
+
+1. Identify available time slots on Google Calendar for the scheduled meetings and breaks.
+2. Create a repeating meeting series in Google Calendar.
+3. Add the bullet points from the note and the meeting links to the corresponding meeting invites.
+4. Schedule the break periods on Google Calendar.
+5. Configure reminders for the specified timing."""
+34.0,"In Figma design ""FinanceApp_UI"", replace all inconsistent icons with a unified set that follows 24px Ã 24px size, 2px stroke weight and 4px padding.",Figma,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Revised Prompt:
+
+Think step-by-step: Update the ""FinanceApp_UI"" design in Figma to standardize and optimize icon consistency across the application. This revision should involve replacing all inconsistent icons with a unified set that adheres to the following design parameters: 
+
+- Icon size: 24px Ã 24px
+- Icon stroke weight: 2px
+- Icon padding: 4px
+
+Constraints:
+- Ensure the revised design maintains user interface fidelity and visual coherence.
+- Identify and replace all icons that do not meet the specified parameters without introducing new design inconsistencies.
+- Verify the updated design is compatible with existing screens and components within the ""FinanceApp_UI"" application."
+35.0,"In the HTML file of my ""portfolio-website"" GitHub repository, update its code to match the theme style of the file located in the ""modern-theme"" folder, add a Get in Touch page like the one in that theme file, and re-upload the updated code back to the same GitHub repository with the commit message: Updated theme style and integrated Get in Touch page.",Github,VS Code,Technology,,,,,,,,,,,,,,,,,,,,,,,,"""Update the HTML code of the 'portfolio-website' repository in GitHub to conform to the styles and layout of the 'modern-theme' folder, incorporating a 'Get in Touch' page with a similar design to the one present in the 'modern-theme' file. Provide a step-by-step guide for the following changes:
+
+1. Identify and update all existing HTML elements and classes to match the new theme style.
+2. Create and integrate a 'Get in Touch' page in the updated website, mirroring its structure, layout, and design from the 'modern-theme' file.
+3. Test the website for any visual inconsistencies or functionality issues after the updates.
+4. Ensure that all changes align with best web development practices and modern accessibility guidelines.
+5. Re-upload the updated 'portfolio-website' repository to GitHub with a commit message: 'Updated theme style and integrated Get in Touch page'."""
+36.0,"Observe my GitHub project ""smart-retail-dashboard"" and add the project description and README, review the charts to add the current product status, record the start date, and set the target date to the 15th of next month.",Github,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step; I need to reformat and enhance the existing prompt to ensure it meets the required standards. Here is the optimized prompt.
+
+Revise the GitHub Project ""smart-retail-dashboard"" to Include a Comprehensive Project Description and README File.
+
+Constraints:
+
+- The project description should briefly outline the purpose, scope, and features of the smart retail dashboard.
+- The README file should include an up-to-date installation guide, instructions for running the project, and relevant dependencies.
+- Review and enhance the existing project charts to accurately reflect the current product status, including relevant metrics and performance indicators.
+- Update the chart to display the start date, and set the target date for project completion to the 15th day of the month following the current month.
+
+Please ensure that all modifications are thoroughly documented and committed to the project repository, and provide a detailed summary of the changes made to the GitHub project ""smart-retail-dashboard""."
+37.0,"Create a new GitHub project named ""team-planning"" using the ""Team Planning"" template. Add new issues from the details in my Google Sheet ""project-issues-tracker"", update them according to their progress, and display them in the Roadmap view with markers added for each milestone and end date.",Github,Sheets,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Here is the rewritten prompt:
+
+""Think step-by-step: Develop an expert-level plan to automate the creation and management of a GitHub project named 'team-planning' utilizing the 'Team Planning' template. The plan should include the following specific actions:
+
+1. Integrate the GitHub project with a Google Sheet titled 'project-issues-tracker', enabling real-time data synchronization and automated issue importing.
+2. Configure the project settings to update issues according to their progress, utilizing GitHub's built-in issue tracking features.
+3. Implement the display of issues in the Roadmap view, including the addition of marker and end date visualizations for each milestone.
+4. Ensure that the project is configured to handle new issues added to the Google Sheet, updating the GitHub project accordingly to reflect progress and milestones.
+
+Constraints:
+- Utilize only publicly available GitHub and Google Sheets APIs.
+- Minimize manual intervention and ensure automated data synchronization.
+- Ensure project settings and Roadmap view display adhere to GitHub's recommended best practices.
+- Develop a scalable plan, capable of handling increasing issue volumes and project complexity."""
+38.0,"Go through my public account following list on Instagram and identify all accounts that do not follow me back. Unfollow these accounts, making sure to leave any verified accounts intact.",Instagram,,Social Media,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Optimize the Instagram account follow list by implementing the following constraints:
+
+ Identify and list all public accounts currently being followed that do not reciprocate with a follow-back, prioritizing non-verified accounts. Exclude Instagram-verified accounts from the unfollow process to ensure these accounts are preserved in the follow list. Develop and execute a plan to securely and efficiently unfollow the non-verified accounts in bulk without disrupting the existing follow list or causing any adverse notifications."
+39.0,"From the 'nlpmodel' GitHub repo containing .py scripts, generate code documentation using Sphinx. Export as HTML, and commit the docs into a new docs/ branch.",Github,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"""Employ the 'nlpmodel' GitHub repository, utilizing its .py scripts, to create documentation using Sphinx (https://www.sphinx-doc.org/). Think step-by-step:
+
+1. Navigate to the repository and install the required dependencies using pip.
+2. Initialize Sphinx and configure it to generate documentation from the provided .py scripts.
+3. Specify a suitable project name, author, and version in the Sphinx configuration file (conf.py).
+4. Generate the documentation in HTML format, ensuring proper formatting, cross-references, and code highlighting.
+5. Create a new branch named 'docs/' and commit the generated HTML documentation to this branch for version control. Please confirm that all changes are properly tracked and the commit message is clear and descriptive."""
+40.0,"Scrape the last 5 video titles and descriptions from the top 5 competitors in ""tech reviews"". Analyse the keywords, video length, and engagement metrics (likes, comments, views). Generate a report that identifies the most successful content pillars and suggests 10 new video ideas that leverage these insights while avoiding direct imitation.",Youtube ,Google Sheets ,Technology,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step to conduct a comprehensive content analysis of the top 5 competitors in the 'tech reviews' niche. 
+
+Specifically, please extract the following data:
+
+1. The last 5 video titles from each competitor.
+2. The corresponding descriptions for these videos.
+
+Next, perform a thorough analysis of the extracted data to identify key trends and patterns. Focus on the following metrics:
+- Keywords used in each title and description.
+- Video length for each uploaded video.
+- Engagement metrics:
+  - Average likes per video.
+  - Average comments per video.
+  - Average views per video.
+
+Utilize these insights to create an actionable report that:
+- Identifies the most effective content pillars and formats employed by the competitors.
+- Suggests 10 innovative video ideas that leverage these insights, while avoiding direct imitation and maintaining a unique perspective. 
+
+Please provide this report in a clear and concise format, with visual aids and supporting data where necessary."""
+41.0,"Find a recipe for ""Ratatouille"" on YouTube for 10 people, save it in downloads and add all the ingredients mentioned in the recipe to the Instacart shopping list.",Youtube ,Instacart,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"""Develop a step-by-step process to optimize finding a YouTube recipe for Ratatouille serving 10 people, downloading and saving it for offline access, and automatically populating all listed ingredients into an Instacart shopping list. Constraints include:
+
+- Searching for 'Ratatouille' recipes on YouTube;
+- Identifying a suitable recipe for 10 people;
+- Downloading and saving the selected recipe in the downloads folder;
+- Extracting a comprehensive list of ingredients mentioned in the recipe;
+- Effectively integrating the ingredient list into the Instacart shopping list for seamless access. 
+
+Think step-by-step."""
+42.0,"Acquire a Kaggle dataset containing transactional data from an e-commerce platform. Load it into Power BI and perform market basket analysis. Build a dashboard that visualises the top 5 product pairings and their profitability, and provide recommendations for a product bundling strategy.",Kaggle ,PowerBI,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a comprehensive plan to acquire and analyze an e-commerce dataset, utilizing market basket analysis in Power BI to inform a product bundling strategy.
+
+Please provide a dataset from Kaggle containing transactional e-commerce data, comprising at least the following elements:
+
+- Customer identifier
+- Product identifier
+- Transaction date
+- Transaction amount
+- Product category
+
+Utilize the specified dataset to follow these steps:
+
+1. Load the dataset into Power BI, ensuring it is properly formatted for analysis.
+2. Perform market basket analysis using a suitable algorithm (e.g., Apriori, FP-Growth) to identify top product pairings and their profitability.
+3. Create a dashboard that visualizes the top 5 product pairings, highlighting their combined sales and profitability.
+4. Provide recommendations for a product bundling strategy based on the findings from market basket analysis, considering factors such as customer purchasing behavior, product relevance, and profitability.
+
+Ensure your response includes:
+
+- A detailed step-by-step explanation of your process and methodology
+- Screenshots or images of the Power BI dashboard, illustrating the visualization of top product pairings and profitability
+- Concrete product bundling strategy recommendations, supported by analysis and data-driven insights"
+43.0,"For making pind-style chole bhature with masala lassi, create the full ingredient list and add items to my Instacart's cart by selecting only those that have the best ratings and lowest price. If any ingredient is not available, find it on eBay using the same rule.",Instacart,eBay,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"""Create a comprehensive list of ingredients required to prepare traditional Punjabi-style chole bhature, accompanied by masala lassi. Additionally, utilizing Instacart's database and implementing the following constraints: 
+
+1. Select only ingredients with average ratings of at least 4.5 out of 5.
+2. Optimize the list to include the lowest total cost of all required ingredients. If an essential item is not available on Instacart, 
+utilize eBay as a fallback option and apply the same rating and cost optimization criteria. 
+
+Please provide a step-by-step breakdown of this process, detailing how the ingredient list is derived and how the substitution of ingredients on eBay (if necessary) affects the overall cost and list of components required for the desired recipe."""
+44.0,"Look for healthy dishes on Glovo that have around 350 calories, at least 25g of protein and moderate fat, with the price under 250 each. Pick at least 5 dishes and add them to cart.",Glovo,,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Please identify and extract the key parameters for a list of healthy Glovo dishes that meet the following criteria: 
+
+1. Nutritional constraints:
+   - Calories: approximately 350 per serving.
+   - Protein: a minimum of 25 grams per serving.
+   - Fat content: moderate, but no specific upper limit provided.
+
+2. Pricing constraint: 
+   - The dish cost should be under $250 (please specify if this is an error, and the actual target price is desired in the specific currency, i.e., Euros or the local currency).
+
+3. Quantity constraint:
+   - Select at least 5 dishes that meet the specified criteria.
+
+4. Next step: 
+   Once the required dishes are identified, add them to a digital shopping cart for further evaluation.
+
+Additional information or clarifications regarding meal preferences (e.g., cuisine type, ingredient aversions, dietary restrictions) would be beneficial for the search process."
+45.0,"Use my 'groceries' list from Notes. Compare prices across Bolt Market, Getir and Gorillas. Add lowest-priced available items to cart. If unavailable, pick close alternatives and add to cart.",,,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop an algorithm to automate grocery shopping by comparing prices of items on my 'groceries' list across multiple platforms, including Bolt Market, Getir, and Gorillas. The algorithm should accomplish the following tasks:
+
+1. Access my 'groceries' list from the Notes application.
+2. Identify prices for each item on the list across the three platforms (Bolt Market, Getir, and Gorillas).
+3. Determine the lowest-priced available item for each item on the list.
+4. If an item is unavailable on the lowest-priced platform, identify a close alternative and compare its price to the lowest-priced non-available option.
+5. Add the lowest-priced item (or a close alternative if the original item is unavailable) to a virtual shopping cart for each platform.
+6. Provide a detailed report outlining:
+    - Prices for each item on the list across the three platforms.
+    - The lowest-priced item (or close alternative) selected for each item.
+    - A virtual shopping cart with the selected items for each platform.
+7. Ensure that the algorithm accounts for any platform-specific features, such as delivery fees, minimum order requirements, or loyalty-program benefits. 
+
+Please execute this algorithm and provide the final report."
+46.0,"Go to Zaras official website and browse the first 2 pages of the Mens Casual Jackets collection. Keep only navy bomber jackets available in size M for casual wear. Compare them by material, giving priority to cotton, wool, or linen blends over polyester. Select the lower-priced option and add it to my cart.",Zara,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: 
+
+I need you to visit Zara's official website and perform the following tasks:
+
+1. Navigate to the Men's Casual Jackets collection on the main page.
+2. Browse through the first 2 pages of the collection and identify the navy bomber jackets.
+3. Filter the search results to include only jackets available in size M for casual wear.
+4. Compare the navy bomber jackets by material, with priority given to cotton, wool, or linen blends over polyester-based materials.
+5. Select the lower-priced option among the available navy bomber jackets that meet the above criteria and add it to the shopping cart."""
+47.0,"Look up the top 20 Italian restaurants in downtown Chicago on Yelp. Skip any that are temporarily closed or have fewer than 250 reviews. From the rest, keep only the ones with at least 4 stars and reviews that mention quick or good service. Then, pick the restaurant that offers the best mix of food quality, ambience, and reasonable wait times (go with a family-owned spot if there's a tie). Finally, check if it's available for 2 people on Friday at 7 PM and save the details to notes.",Yelp,,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"""Retrieve a list of the top 20 Italian restaurants in downtown Chicago on Yelp, adhering to the following filters:
+
+1. Exclude establishments that are temporarily closed or have fewer than 250 reviews.
+2. Filter the remaining restaurants by a minimum rating of 4 stars.
+3. Select only the restaurants that have reviews mentioning 'quick' or 'good' service.
+
+Upon filtering, identify the restaurant that best balances the following attributes:
+- Food quality
+- Ambience
+- Reasonable wait times
+
+In the event of a tie, prioritize family-owned establishments.
+
+Next, verify the availability of the selected restaurant for a reservation of 2 people on a Friday at 7 PM. Finally, save the resulting restaurant details, including its name, address, and reservation information, to a note-taking system for future reference."""
+48.0,"Search for ingredients to cook chicken salad on Just Eat. Ensure all items are from the same brand line or premium quality category. Compare pack sizes for best value and add them to cart, keeping the total cost under 1000.",Just Eat,,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: 
+
+Design a recipe for chicken salad on the Just Eat platform. Identify premium quality ingredients from a single brand line or the premium quality category, ensuring consistency in quality and possibly cost. 
+
+1. Research and list at least 3-5 suitable brand lines or premium quality categories available on Just Eat.
+2. Compare the pack sizes of these ingredients to determine the best value options.
+3. Calculate the total cost of these ingredients and select those that maintain a total cost under £1000 (GBP).
+4. Add these selected ingredients to a virtual cart on Just Eat for further analysis.
+
+Please provide the optimized list of ingredients and their respective pack sizes, along with the total cost, to inform the final selection for the chicken salad recipe."""
+49.0,"Search Expedia for round-trip flights from New York to Paris from Oct 10 to Oct 20. Among available flights, filter for only economy class, nonstop or 1-stop flights, under $850. Compare and select the option based on the least total travel time, layover convenience, baggage policy in low cost and save it to my ParisTrip2025 itinerary.",Expedia,,Travel,,,,,,,,,,,,,,,,,,,,,,,,"""Please analyze Expedia's flight options for a round-trip journey from New York to Paris with travel dates between October 10th and October 20th. Utilizing the following filter parameters, identify the optimal flights: 
+
+- Travel class: Economy
+- Flight route type: Nonstop or 1-stop flights only
+- Maximum ticket price: $850
+- Priority considerations: 
+  1. Least total travel time
+  2. Optimal layover convenience
+  3. Favorable baggage policy in terms of costs and allowances
+
+Upon identification of suitable flights, utilize automated tools to select the most advantageous option and save it to my pre-existing itinerary named 'ParisTrip2025' on Expedia."""
+50.0,"On Netflix, look for crime drama series released after 2018 with at least two seasons available. From the top 10, filter out those with IMDb scores below 7.0. Compare the rest based on audience reviews mentioning story pacing and character depth. Pick the series that provides the most engaging storyline without dragging episodes, then add it to my Watchlist.",Netflix,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"**Expert Prompt: Series Recommendation Optimization**
+
+Think step-by-step: Develop a plan to optimize the selection of a crime drama series on Netflix that meets specified criteria.
+
+**Constraints:**
+
+1. Series must be:
+   - Released after 2018
+   - Have at least two seasons available
+   - Available on Netflix
+   - Genres: Crime, Drama
+   
+
+2. **Initial Filter:**
+   - Select top 10 crime drama series from Netflix that meet the specified criteria.
+
+3. **Rating Filter:**
+   - Exclude series with an IMDb score below 7.0.
+
+4. **Comparison Criteria:**
+   - Analyze audience reviews to identify series that:
+     - Receive high praise for story pacing
+     - Receive high praise for character depth
+
+5. **Engagement Evaluation:**
+   - Evaluate the selected series based on their ability to provide the most engaging storyline without dragging episodes.
+
+6. **Watchlist Addition:**
+   - Select the crime drama series that meets the specified criteria and provides the most engaging storyline, and add it to my Watchlist.
+
+**Output:**
+
+Provide the optimized crime drama series meeting the specified criteria, with a detailed comparison of the selected series and reasons for the recommendation."
+51.0,"Search on Zomato for Insta-worthy restaurants in my city with great ambience and 4+ rating. Shortlist 35 options that are within a 1000 per person budget, serve both veg and non-veg and have trending photos or reviews mentioning ambience and bookmark the shortlisted restaurants.",Zomato,,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step to optimize a meal planning search on Zomato: 
+
+Given parameters: 
+- A list of Insta-worthy restaurants in my city with a great ambience and a minimum rating of 4.0.
+- Budget consideration: individual costs should not exceed Rs. 1000 per person.
+- Dietary flexibility: shortlisted restaurants should serve both vegetarian and non-vegetarian options.
+- Social media relevance: the selected establishments should have trending photos or reviews that mention ambience.
+ 
+Objective: Develop a step-by-step approach to shortlist and bookmark 3-5 top-rated Insta-worthy restaurants in my city, meeting the specified criteria, within a 1000-rupee per person budget."""
+52.0,"On Duolingo, check my current progress in Spanish. Identify the 3 weakest areas where I make the most mistakes (grammar, vocab, listening, etc.). Create a 7-day focused study plan prioritizing those areas while keeping practice sessions under 30 minutes per day. Add reminders to my calendar at 8 pm.",Duolingo,,Education,,,,,,,,,,,,,,,,,,,,,,,,"""Develop a comprehensive, 7-day study plan for Duolingo's Spanish course that optimizes improvement in the user's weakest areas. Based on recent progress analysis, please provide:
+
+1. A prioritized list of the top 3 areas where the user is making the most mistakes (grammar, vocabulary, listening, reading comprehension, writing, pronunciation, or any other relevant skill).
+2. A step-by-step plan for each of the 7 days, allocating 30 minutes or less per practice session.
+3. A suggested calendar update to remind the user to practice at 8 pm each day.
+  
+Think step-by-step, considering the following constraints:
+- The user's progress in Spanish is the primary data input.
+- The 7-day plan should be adaptable to accommodate varying study schedules.
+- The study plan should cater to the user's weaknesses, focusing on improvement in the identified areas."""
+53.0,"Convert the ""main_file"" CSV file into a structured JSON file. Ensure that each row becomes a JSON object, with column headers as keys. Save the output as converted_data.json. The code must be generalized so it can handle any CSV file with varying columns and rows.",VS Code,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Here's a rewritten prompt that incorporates the requested changes:
+
+""Design a Python function to convert a given CSV file into a structured JSON file, where each row in the CSV corresponds to a JSON object with column headers as keys. Consider the following constraints: 
+
+- The function should accept a CSV file as input and output a JSON file.
+- The code should be generalized to handle CSV files with varying columns and rows.
+- The JSON file should be saved with a specific filename (e.g., 'converted_data.json').
+- The function should be capable of handling CSV files of any size.
+- The function should include error handling to ensure it can handle potential issues such as file missing, file not in correct format, etc.
+Think step-by-step."""
+54.0,"Given a messy Excel file with product sales data (inconsistent casing, duplicates, missing values), clean the data, normalise product names, and generate a draft report with the top 5 best-selling products. Export cleaned data to cleaned_sales.xlsx and the report as sales_report.pdf.",Excel,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Given a messy Excel file containing product sales data with the following characteristics: inconsistent casing in headers and values, duplicate entries, and missing values in various fields, I need a step-by-step solution to:
+
+1. Clean the data by:
+    a. Standardizing data types (e.g. converting all header casing to title case)
+    b. Removing duplicates
+    c. Handling missing values (e.g. replacing with a default value, deleting rows)
+2. Normalize product names by:
+    a. Tokenizing product names into individual words
+    b. Lemmatizing or stemming product names to their base form
+    c. Removing stop words and punctuation
+3. Generate a draft report with the top 5 best-selling products, including:
+    a. Product name
+    b. Total sales
+    c. Average sale price
+4. Export the cleaned data to a new Excel file named ""cleaned_sales.xlsx""
+5. Export the report as a PDF file named ""sales_report.pdf""
+
+Please provide a step-by-step solution, including code and data preprocessing techniques, to accomplish the above tasks."
+55.0,"Check my Amazon order history for the last 3 months. Identify items that were returned because of defective or not as described. Summarize the most common issue across these returns and draft a short message to Amazon customer support requesting a solution (like quality check, refund policy improvement, or replacement guarantee).",Amazon,,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"**Expert Analysis and Customer Support Request**
+
+**Task:** Conduct a 3-month Amazon order history review, identify defective or not-as-described returns, and summarize the most common issue.
+
+**Constraints:**
+
+* Analyze order history data from the last 3 months.
+* Identify returns with reasons 'defective' or 'not as described'.
+* Summarize the most frequent issue across these returns.
+
+**Required Deliverable:**
+
+A concise, evidence-based summary of the most common return issue, including:
+- A clear description of the problem.
+- A proposed solution (e.g., quality check, refund policy improvement, replacement guarantee).
+- A draft message to Amazon customer support requesting a solution.
+
+**Think step-by-step:**
+
+1. Gather and analyze Amazon order history data from the last 3 months.
+2. Identify returns with reasons 'defective' or 'not as described'.
+3. Categorize and count these returns by product categories or common characteristics.
+4. Summarize the most frequent issue, including the frequency and affected product categories.
+5. Develop a concise, evidence-based proposed solution to address the common issue.
+6. Draft a clear and concise message to Amazon customer support requesting the proposed solution.
+7. Finalize and present the summary, solution, and message in a clear, professional format."
+56.0,"Transform ""video_data"" CSV into SQL tables, infer types, apply PRIMARY KEY and NOT NULL, normalise text and dates, split multi-tag fields into video_tags, add derived duration_minutes, perform batched inserts, index upload_date and category_id, verify row counts and anomalies, run the SQL script in MySQL Workbench, and save it as video_data.sql.",SQL Workbench,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Here is a rewritten expert prompt with clear constraints, added 'Think step-by-step', and a more professional tone:
+
+""Think step-by-step. Develop a Python script that performs the following tasks when processing the 'video_data' CSV file:
+
+1. Transform the CSV data into an intermediate data structure (e.g., Pandas DataFrame) with inferred data types for all columns.
+2. Apply PRIMARY KEY constraints to unique identifier columns, and establish NOT NULL constraints on columns containing non-null data.
+3. Normalize text data by:
+    a. Removing leading/trailing whitespace and special characters.
+    b. Converting all text data to lowercase.
+4. Normalize date data by:
+    a. Formatting unstandardized dates into a consistent format (e.g., 'YYYY-MM-DD').
+    b. Removing time components from date columns.
+5. Split multi-tag fields (e.g., tags) into a separate table named 'video_tags'.
+6. Calculate and add a derived column named 'duration_minutes' based on an existing duration column.
+7. Insert the processed data into a MySQL database in batches to improve performance.
+8. Create indexes on 'upload_date' and 'category_id' columns for efficient querying.
+9. Verify the row counts and detect any anomalies in the processed data.
+10. Generate a SQL script ('video_data.sql') containing the data transformation and loading process.
+11. Execute the generated SQL script in MySQL Workbench to populate the target database.
+
+Please use the following constraints:
+- Use Python 3.9+.
+- Ensure compatibility with MySQL 8.0 or later.
+- Utilize optimized data structures and algorithms for performance.
+- Employ exception handling for robust error handling.
+- Provide comprehensive comments and docstrings for transparency.
+
+Deliver the complete Python script and the generated 'video_data.sql' file as output."""
+57.0,"Create a new playlist named 'Cricket' containing the last 5 Men's Cricket World Cup final highlights from official channels. Include only videos that are HD (1080p or higher), under 15 minutes, and feature English commentary.",YouTube,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"Create a playlist named 'Cricket' that incorporates the last 5 men's Cricket World Cup final highlights from official channels. To fulfill this task, we must adhere to the following constraints:
+
+- All video selections must originate from official Men's Cricket World Cup channels.
+- Each video must have a resolution of 1080p or higher (HD).
+- The duration of each video must be under 15 minutes.
+- The videos must feature English commentary.
+
+Think step-by-step: 
+
+1. Identify the last 5 Men's Cricket World Cup final matches and their respective official channels.
+2. Search for HD (1080p or higher) video highlights from the identified matches.
+3. Filter the results to exclude videos exceeding 15 minutes in duration and those with non-English commentary.
+4. Organize the selected videos into a single playlist named 'Cricket'."
+58.0,"Look at my Strava data from the past 30 days and figure out my average daily step count compared to my 10,000 steps/day goal. Point out the three weekdays where I usually fall short and suggest small changes, like taking the stairs or adding a short walk after lunch and reset my step goal to be about 20% higher than my current average so I can keep improving.",Strava,,Fitness & Health,,,,,,,,,,,,,,,,,,,,,,,,"""Analyze my Strava data from the past 30 days and provide a step-by-step breakdown of the following: 
+
+1. Calculate my overall average daily step count for the observed period, along with a comparison to my target goal of 10,000 steps/day.
+2. Identify the three weekdays where my step count consistently falls short of the target goal.
+3. Based on this analysis, suggest actionable strategies for incremental increases in daily step count, including small tweaks such as utilizing stairs or incorporating a short walk after lunch.
+4. Recalculate my daily step goal by increasing the target by approximately 20% to reflect a more ambitious yet realistic objective for continued improvement.
+
+Consider the following constraints when providing your analysis and recommendations:
+- The data should only include the past 30 days of Strava activities.
+- The target goal should be based on the observed data and not a generic value.
+- Suggestions for increasing daily step count should be practical, achievable, and tailored to my specific Strava data.
+
+Think step-by-step."""
+59.0,"Search for the latest shopping haul video about formal trousers for women from verified Fashion & Ecommerce creators. Extract all products shown or mentioned in the video, retrieve their purchase links from the video description or creator's bio, and only add them to the wishlist if the product is available in size 26 or 28.",YouTube,Amazon/Myntra/Zara,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step to extract and filter relevant information from a search-optimized dataset as follows: 
+
+Given a specific search query, 'latest shopping haul video about formal trousers for women', find and select videos from verified Fashion & Ecommerce creators on a designated platform (e.g., YouTube, TikTok). Extract all products visually shown or verbally mentioned within these selected videos. 
+
+Retrieve the purchase links associated with these extracted products from the video description or the creator's bio. Filter the product list to include only products that match specific size criteria (size 26 or 28). 
+
+Output the curated list of products meeting the specified size requirements, along with their corresponding purchase links, for further consideration and addition to a shopping wishlist."""
+60.0,"I feel restless at night. Build me a 2-hour playlist of calm, instrumental tracks with soft piano, acoustic melodies, and ambient sounds to help me relax and drift off to sleep.",Spotify,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a customized 2-hour playlist comprising calming, instrumental music, specifically tailored to address nighttime restlessness by incorporating soft piano, acoustic melodies, and ambient sounds that promote relaxation and induce sleep. 
+
+Constraints:
+- Playlist duration: precisely 2 hours (120 minutes)
+- Music genre: calm, instrumental tracks
+- Instrumental features: 
+  1. Soft piano
+  2. Acoustic melodies
+  3. Ambient sounds
+- Primary functions: promote relaxation and facilitate sleep 
+- Playlist structure: step-by-step recommendations, considering optimal song transitions and dynamic changes to maintain soothing atmosphere."
+61.0,"Track the prices of the MacBook Air M2 (256GB/512GB storage) on Best Buy and Amazon, and check available credit card discounts and delivery details on both sites. Select the option with the best overall offer and add it to the cart.",Best Buy,Amazon,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Conduct a comparative analysis of MacBook Air M2 (256GB and 512GB storage options) prices on Best Buy and Amazon. 
+
+1. Collect current prices for the specified MacBook Air M2 models on both Best Buy and Amazon.
+2. Verify and identify available credit card discounts, promotions, and loyalty program offers on each platform.
+3. Determine shipment and delivery options, including estimated delivery times, costs, and estimated tax amounts on both platforms, whenever necessary.
+4. Assess and compare the total costs, including prices, discounts, taxes, and delivery fees for both Best Buy and Amazon options, to identify the best overall offer.
+5. Select and purchase the MacBook Air M2 model, adhering to the identified best offer, and proceed to check out to add it to the cart."
+62.0,I have a folder named BirthdayPics with photos. Create a 4-frame Instagram Story collage using the same design template and font style I used in my last story highlight called Family. Add upbeat background music from Instagram's library (pick one similar in vibe to Happy by Pharrell). Upload the story in sequence to my Instagram account.,Instagram,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"""Create a 4-frame Instagram Story collage using the following specifications:
+- Source: Photos from the 'BirthdayPics' folder
+- Design template and font style: Match the existing template and font used in the last story highlight 'Family'
+- Music: Select a background track from Instagram's library with a similar upbeat vibe to 'Happy' by Pharrell
+- Sequencing: Upload the story frames in sequence
+- Output: Publish the final Instagram Story to my account
+
+Think step-by-step"""
+63.0,"Edit a 4-minute product review. Import footage from the 'Headphones Shoot' folder on the desktop, trim pauses, zoom on product details, add animated text for key specs, normalize audio, overlay background music lightly, and export in 1080p MP4 for YouTube.",Final Cut Pro,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Optimize and refine a 4-minute product review video by following these specifications:
+
+1. Video Editing Task:
+   - Source files: Import all necessary footage and media from the designated 'Headphones Shoot' folder located on the user's desktop.
+   - Trim unnecessary pauses and optimize the overall pacing of the video.
+   - Utilize visual zoom to highlight key product features and details.
+
+2. Text Animation:
+   - Integrate animated text elements to display the product's key specifications.
+
+3. Audio Processing:
+   - Normalize the audio levels to achieve consistent volume throughout the video.
+
+4. Music and Sound Design:
+   - Overlay background music subtly, ensuring it does not overpower the voiceover or other key audio components.
+   - Ensure the audio mix is balanced and pleasing to the ear.
+
+5. Export Requirements:
+   - Finalize the edited video in 1080p resolution and export the file in MP4 format, suitable for YouTube publication.
+   - Verify all elements are well-integrated and visually appealing before exporting the final product.
+   - Deliver the edited video file promptly for further review and approval."
+64.0,"Find and follow 5 Instagram thrift stores that sell clothing and deliver in my country. Only include stores with at least 10k followers, preferably those offering return or exchange options.",Instagram,,Social Media,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step to provide a list of Instagram thrift stores that meet the following criteria:
+
+Identify and select 5 Instagram-based thrift stores that operate within my country and specialize in selling clothing products.
+Ensure each selected store has a following count of at least 10,000 users.
+Prioritize stores that offer return or exchange options for customers.
+Verify the stores' delivery capabilities within my country, ensuring they can ship products directly to me.
+Present the 5 selected stores in a concise and organized manner, including their Instagram handles, store descriptions, and any additional relevant information."
+65.0,"Take 6 clips from the PetClips folder and arrange them in the order of introduction, funny moment, surprise, and ending, keeping the total length under 50 seconds. Add the background track Sneaky Snitch by Kevin MacLeod. Place captions at 0:000:05 saying Meet my cat, the star of the day, at 0:060:15 saying When snacks take too long, at 0:160:30 saying Didn't see that coming!, and at 0:310:45 saying And that's how my cat rules the house. Finally, export and upload it as a YouTube Short with the title My Cat's Funniest Day Ever.",Youtube,Canva,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Given the ""PetClips"" folder, create a 6-clip montage that adheres to the following narrative structure: introduction, funny moment, surprise, and ending. Ensure the total video length is under 50 seconds. The background music will be ""Sneaky Snitch"" by Kevin MacLeod. Implement the following captioning schedule: 
+- 0:00-0:05: ""Meet my cat, the star of the day""
+- 0:06-0:15: ""When snacks take too long...""
+- 0:16-0:30: ""Didn't see that coming!""
+- 0:31-0:45: ""And that's how my cat rules the house.""
+
+Following production, export the video as a YouTube Short and title it ""My Cat's Funniest Day Ever."""
+66.0,"Find the top, latest, and most important news about CUA (Computer Using Agent) published today from verified sources. Summarize the key points then design a LinkedIn post on Canva that includes a visually appealing headline, 2-3 key takeaways and relevant AI-related graphics or icons. Ensure the design is professional, easy to read and fits LinkedIn's recommended dimensions.",Canva,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Here's a rewritten and optimized prompt:
+
+""Design a LinkedIn post utilizing verified sources to present the latest news about CUA (Computer Using Agent) published today. 
+
+**Constraints:**
+
+- Source verification: Ensure that the news articles are from reputable and trustworthy news outlets;
+- Data freshness: Focus on the latest news available for CUA as of today's date;
+- Summarization: Compress key points into 2-3 concise, bullet points for easier audience comprehension;
+- Visual design: Utilize Canva to create a visually appealing headline, along with AI-related graphics or icons;
+- Layout and dimensions: Ensure the design meets LinkedIn's recommended dimensions for optimal engagement;
+- Professionalism: Present a clear and easy-to-read format for maximum audience digestibility.
+
+**Task:**
+
+Think step-by-step to:
+
+1. Source the latest news articles about CUA from verified news outlets.
+2. Summarize the key points into 2-3 main takeaways.
+3. Design a visually appealing LinkedIn post using Canva, incorporating the headline, takeaways, and AI-related graphics or icons.
+4. Confirm that the final design meets LinkedIn's recommended dimensions and adheres to a clear, professional format."""
+67.0,"I have two drafts: one showing my messy room and one showing the cleaned version. Create a 10-second TikTok with a quick before to after transition synced to the song Makeba by Jain, add the caption From chaos to calm , and upload it with the hashtags #RoomMakeover and #BeforeAfter.",TikTok,,Social Media,,,,,,,,,,,,,,,,,,,,,,,,"Here's the optimized prompt:
+
+Design a 10-second TikTok video with the following parameters:
+
+**Content:**
+
+- Provide two distinct visuals: 
+  1. A messy room (before state) 
+  2. The same room after a thorough cleaning (after state)
+
+- Implement a seamless transition between the two visuals, ideally using a 'before to after' effect.
+
+**Audio:**
+
+- Utilize the song ""Makeba"" by Jain as the background music, ensuring it is accurately synced to the 10-second video duration.
+
+**Metadata:**
+
+- Create a caption for the video: ""From chaos to calm"".
+
+- Specify the exact hashtags for tagging: ""#RoomMakeover"" and ""#BeforeAfter"".
+
+**Technical Requirements:**
+
+- The final video should run for exactly 10 seconds.
+
+- Ensure the video's duration, transition, and audio syncing are all optimized for smooth playback.
+
+**Think step-by-step:**
+
+1. Identify and obtain necessary visuals (before and after states)
+2. Implement the 'before to after' transition effect
+3. Sync the ""Makeba"" song with the 10-second video duration
+4. Compose the desired caption
+5. Tag the video with the specified hashtags
+6. Adjust and finalize the video length to meet the 10-second requirement."
+68.0,"Fetch the last 50 comments from ""Are Trump's tariffs pushing India into China's arms?"" by DW News on YouTube video, detect sentiment polarity for each, extract frequently mentioned keywords, generate a word cloud image, summarise findings into a Markdown report, and store both raw data and summary in a Google Sheet, also excluding the vulgar comments.",Youtube,Google Sheets,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step to optimize the following expert prompt:
+
+**Task:** Analyze the YouTube video ""Are Trump's tariffs pushing India into China's arms?"" by DW News and provide an in-depth analysis of the comments section.
+
+**Constraints:**
+
+1. **Data Source:** Use the YouTube API to fetch the last 50 comments posted on the specified video.
+2. **Sentiment Analysis:** Apply a natural language processing technique (e.g., VADER, TextBlob) to determine the sentiment polarity of each comment, excluding comments with a profanity threshold above 0.5 (e.g., using the NLTK library).
+3. **Keyword Extraction:** Identify the most frequently mentioned keywords (top 10) across all comments using a part-of-speech (POS) tagger (e.g., spaCy) to filter out stop words and nouns.
+4. **Word Cloud Generation:** Create a word cloud image representing the top keywords, using a library such as WordCloud.
+5. **Markdown Report:** Summarize the findings into a Markdown report, including:
+	* Sentiment polarity distribution of comments
+	* Top 10 frequently mentioned keywords
+	* A brief summary of the most common themes and ideas
+6. **Data Storage:** Store both the raw data (comments) and the summary in a Google Sheets document.
+
+**Additional Requirements:**
+
+* Ensure the analysis is performed in a language-agnostic manner.
+* Handle any rate limits or API errors related to data retrieval.
+* Provide clear instructions for reproducing the results.
+* Use a consistent formatting style (e.g., Markdown, JSON) for storing data."
+69.0,"Take the audio file Episode15_Raw and split it into three segments: introduction, main discussion, and Q&A. Add the intro and outro music from my jingle folder, cut out filler pauses, and normalize the volume. Export the final version as an MP3 and upload it to my Spotify podcast with the title Ep. 15  The Future of AI in Daily Life.",Spotify,Audacity,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Here is the rewritten expert prompt:
+
+""Create a professionally edited audio podcast from the raw file 'Episode15_Raw' by completing the following tasks in sequence:
+
+1. Separate the audio file into distinct segments: introduction, main discussion, and Q&A.
+2. Remove the filler pauses from the main segments.
+3. Insert the intro and outro music from my designated 'jingle folder' at the beginning and end of each respective segment.
+4. Normalize the volume to ensure consistent levels throughout the podcast.
+5. Export the final edited podcast as a high-quality MP3 file.
+6. Publish the edited podcast on my Spotify account under the title 'Ep. 15 - The Future of AI in Daily Life.' 
+
+Please adhere to industry-standard audio editing practices and ensure that the output meets the highest quality standards. Think step-by-step."""
+70.0,"Collect 30 comments with the highest likes from the ""Why Silicon Valley is here?"" by Vox on YouTube video, detect all questions asked in comments, auto-generate summarised responses, and prepare a Gmail draft with the summary of questions and suggested replies, excluding the inappropriate comments.",Youtube,Gmail,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Here's the optimized prompt:
+
+""Develop a script that adheres to the following constraints:
+
+* Extract the 30 most popular comments (ranked by likes) from the YouTube video titled 'Why Silicon Valley is here?' by Vox.
+* Utilize natural language processing (NLP) to identify and categorize questions asked in the comments, excluding any inapplicable or irrelevant content.
+* Automatically generate succinct and informative summarized responses to the detected questions.
+* Create a draft email in Gmail format, which includes:
+  a) A summary of the questions asked in the comments.
+  b) Suggested replies to the questions, leveraging the auto-generated summarized responses.
+  c) Ensure the email remains professional and engaging.
+
+Think step-by-step, prioritizing data quality, accuracy, and relevance throughout the entire process."""
+71.0,"Fetch all pending Google Reminders, classify them into categories, detect overdue tasks, prioritise them by urgency, auto-generate a structured task list with deadlines, and prepare a Gmail draft attaching the list.",Reminders,,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"**Task Optimization and Automation Expert Prompt:**
+
+""Think step-by-step to develop an integrated solution for optimizing Google Reminders using advanced automation and AI-driven task management. Please consider the following constraints:
+
+1. The system should fetch all pending Google Reminders and categorize them into relevant groups.
+2. The system should identify and flag overdue tasks based on their original due dates and deadlines.
+3. Overdue tasks should be prioritized by urgency, considering factors such as proximity to the deadline and task importance.
+4. A structured, tabular task list should be generated, including:
+   - Task description and title
+   - Original due date and deadline
+   - Priority level (high, medium, low)
+   - Category or group assignment
+   - Completion status
+5. The system should create a new Gmail draft with the generated task list attached, ready for sending to the user or relevant stakeholders.
+
+Please design a seamless and efficient workflow that meets these requirements, utilizes standard Google APIs and integrations, and adheres to best practices for task management, time organization, and productivity optimization."""
+72.0,"Based on the songs I recently listened to and the songs already in my Morning Vibes playlist, find 10 tracks released in the last 3 years that closely match my taste in a new playlist Morning Vibes 2.0.",Spotify,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"""Develop an optimized music recommendation algorithm to generate a new playlist 'Morning Vibes 2.0.' Based on the existing 'Morning Vibes' playlist and the recently listened-to songs, identify 10 tracks from the last 3 years that closely align with the user's music preferences. The recommended tracks should be characterized by similar genres, moods, and tempos, with a primary focus on maintaining a consistent and cohesive sonic experience within the new playlist. Think step-by-step, considering the following constraints:
+
+- Genre diversity: Incorporate a mix of genres and sub-genres to cater to the user's varied tastes.
+- Mood and tempo consistency: Ensure the recommended tracks maintain a consistent morning-oriented vibe, balancing energizing and relaxing elements.
+- Recent releases: Prioritize tracks released within the last 3 years to ensure the playlist showcases contemporary music.
+- Playlist coherence: Consider the user's existing 'Morning Vibes' playlist to maintain a cohesive sound and flow."""
+73.0,"Check if the same room I cancelled for my December trip to Paris is still available at the same price on Booking.com, and if not, check the same hotel on TripAdvisor and Expedia for the same or lower price, and if still unavailable, find an alternative hotel within the same price range.",Booking.com,TripAdvisor,Travel,,,,,,,,,,,,,,,,,,,,,,,,"""Develop a comprehensive travel accommodation management plan to ensure seamless trip arrangements. 
+
+Task:
+
+1. Verify the availability of the previously cancelled room at the original hotel on Booking.com, taking note of the current price.
+2. If the room is no longer available at the original price, conduct a comparative analysis to find the same hotel on TripAdvisor and Expedia, identifying any available rooms within the same or lower price range.
+3. If the hotel is still unavailable at a reasonable price, provide an alternative hotel recommendation within the same price range as the original booking, ensuring optimal value for the December trip to Paris.
+
+Constraints:
+
+- Utilize Booking.com, TripAdvisor, and Expedia as the primary search engines for hotel availability.
+- Prioritize hotels that offer the same or lower price compared to the original booking.
+- Provide a clear breakdown of the room's availability and corresponding prices across the mentioned platforms.
+- Deliver an alternative hotel suggestion that meets the specified price criteria.
+
+Think step-by-step, leveraging online resources to facilitate efficient and informed decision-making."""
+74.0,"Get details of company reviews, salary insights, job openings, and interview questions for the top 5 multinational companies from Glassdoor and Indeed; clean and normalise the extracted data; create an SQL table with appropriate columns (company_name, review, salary_range, job_title, location, interview_question, source); and insert all values into the table with generated SQL INSERT statements.",Glassdoor/ Indeed,SQL,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Here's a rewritten prompt following the specified guidelines:
+
+""Develop a comprehensive data extraction and processing plan to obtain and organize key information on the top 5 multinational companies from reputable sources (Glassdoor and Indeed). The goal is to acquire and standardize data regarding reviews, salary insights, job openings, and interview questions. 
+
+Think step-by-step:
+
+Specifically, create a detailed outline that includes:
+
+- Extract relevant data from both Glassdoor and Indeed, focusing on the top 5 multinational companies.
+- Clean and normalize the extracted data to ensure consistency and accuracy.
+- Design a suitable relational database schema featuring an SQL table with the following columns:
+  - company_name
+  - review
+  - salary_range
+  - job_title
+  - location
+  - interview_question
+  - source
+- Generate SQL INSERT statements to populate the table with the collected and cleaned data, considering any necessary data transformations or handling of missing values.
+- Deliver a clear and step-by-step guide for executing the outlined plan, including necessary code snippets or SQL queries to facilitate the task.
+
+Assure that the resulting SQL table is well-structured, easily maintainable, and ready for further analysis or manipulation as needed."""
+75.0,"Create a PowerPoint presentation from a project_summary.docx file, extract section titles into slides, convert charts from data.xlsx into embedded slide visuals, apply a professional theme, insert speaker notes from notes.txt, and export as .pdf version.",Powerpoint,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step to reformat and optimize the prompt:
+
+""Develop a comprehensive PowerPoint presentation from the provided source files, adhering to the following specifications:
+
+1. Utilize the contents of project_summary.docx as the foundation for the presentation, extracting key section titles and converting them into standalone slides.
+2. Import charts and visualizations from data.xlsx and embed them directly into the corresponding slides, ensuring accurate data representation.
+3. Apply a professional and visually appealing theme to the presentation, incorporating a cohesive design and layout that enhances readability.
+4. Include speaker notes from the provided notes.txt file, ensuring that all relevant information is available for presentation purposes.
+5. Export the final presentation as a PDF file, maintaining all formatting and design elements.
+
+Please provide detailed instructions on the steps to accomplish this task, including any necessary software, tools, or scripting required to complete the project efficiently and effectively."""
+76.0,"From my Gmail inbox, find the latest emails from my manager and project team. If any of them mention the words 'deadline' or 'urgent,' mark them as high priority and add them to my calendar with a reminder set for two days before the deadline.",Gmail,Google Calendar,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a scripted procedure to automate the following tasks. 
+
+For an individual with a Gmail account, extract their inbox emails and filter out the latest communications from their manager and project team. Identify emails containing the keywords 'deadline,' 'deadlines,' 'urgent,' or 'urgency,' and reclassify them as high priority. For each high-priority email, retrieve the specified deadline date, calculate a reminder date two days prior to the deadline, and schedule a calendar event with corresponding reminder notifications."
+77.0,"Scan all PDFs in Google Drive tagged 'contract', extract key dates, and generate a summary in Google Docs.",Google Drive,,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Here's the rewritten expert prompt:
+
+""Develop a script that performs the following tasks in an automated pipeline: 
+
+1. Queries Google Drive to identify all PDF files tagged 'contract'.
+2. Extracts key dates (including but not limited to, signing dates, expiration dates, renewal dates, and any other relevant date information) from each identified PDF file.
+3. Generates a summary in a new Google Doc document for each extracted PDF, incorporating the key dates and any other relevant information.
+ 
+Think step-by-step."""
+78.0,"From my Google Calendar, find all meetings scheduled for next week that are longer than 1 hour, and revise the schedule to reduce meeting time by at least 30% without removing any required attendees or creating overlapping sessions, merging similar meetings when the meeting name or attendees are the same on the same day.",Google Calendar,,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Given my Google Calendar data for the upcoming week, I would like to accomplish the following task:
+
+1. Identify all meetings scheduled for next week with durations exceeding 1 hour. 
+2. Develop a revised schedule for these meetings with a reduced total duration of at least 30% compared to the original schedule.
+3. Ensure that no essential attendees are removed from the revised schedule and that no sessions overlap with one another.
+4. If there are multiple meetings on the same day with identical names or attendees, integrate these meetings into a single merged session, maintaining the existing attendees and preserving the original meeting start times.
+
+When generating the revised schedule, please adhere to the following constraints:
+
+- No meetings can be postponed or rescheduled outside of the original meeting duration range.
+- Essential attendees must remain in the revised schedule.
+- The revised schedule must fit within the existing calendar time slots without any gaps or overlaps.
+- Meetings with identical names or attendees on the same day should be merged into a single session."
+79.0,"Extract GitHub repository statistics including stars, forks, and contributors, generate a comparative summary in Google Docs, and create a visual report highlighting the most active projects.",Github,Gooogle Docs,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a Python script to collect GitHub repository statistics (stars, forks, and contributors) for a specified set of repositories, consolidate the data into a Google Sheets document, and generate a visual report in Google Data Studio highlighting the most active projects based on commit frequency and contributor count."
+80.0,"Save all LinkedIn courses related to ""AWS"" that are 23 hours long, and save their links along with the timing details in the ""Course Time"" notes.",Notes,Linkedin,Education,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: 
+
+Identify and extract LinkedIn courses focused on Amazon Web Services (AWS) with a duration of 2-3 hours. Please compile a list of these courses along with their corresponding links, timing details (including start and end times), and add the information to the 'Course Time' notes for easy access and organization."""
+81.0,Look at my Google Keep shopping list and check if any of the ingredients I've noted are already in my Amazon account from my recent order. Only add missing ingredients to my Amazon cart to avoid duplicates.,Amazon,Google Keep,Fashion & Ecommerce,,,,,,,,,,,,,,,,,,,,,,,,"""Review my Google Keep shopping list and identify the ingredients that are not currently listed among the items from my most recent Amazon order. Then, utilize my Amazon account to determine which of these missing ingredients are not already in my Amazon cart. Finally, add only the missing ingredients to my Amazon cart to prevent potential duplicates."""
+82.0,"Plan my daily commute from home to work for next week using Google Maps. If the driving time exceeds 45 minutes, suggest a public transportation route instead, but only if the total time is under 55 minutes and send it to my phone.",Google Maps,,Travel,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Given the starting point (home) and the destination (work), with daily commute planning for next week, develop an optimized daily route suggestion framework using Google Maps. 
+
+The route suggestion criteria are as follows:
+
+- Calculate the most efficient driving route from home to work for each day of the next week, prioritizing minimized travel time.
+- If the driving time exceeds 45 minutes, provide an alternative public transportation route suggestion for that day.
+- Ensure the public transportation route alternative does not exceed 55 minutes in total travel time.
+- Output the suggested optimal daily route in a format suitable for sending to my phone, including real-time traffic updates and estimated arrival times."
+83.0,"Search Reddit's r/cscareerquestions and LinkedIn groups for threads discussing common mistakes in technical interviews for Data Engineer roles. Extract top 10 recurring mistakes, and append them to a Google Doc titled 'Data Engineer Pitfalls'.",Reddit/LinkedIn,Google Docs,Social Media,,,,,,,,,,,,,,,,,,,,,,,,"**Expert Prompt:**
+""Develop a comprehensive analysis of common mistakes in technical interviews for Data Engineer roles by scouring relevant threads on Reddit's r/cscareerquestions and LinkedIn groups. Identify and categorize the top 10 recurring mistakes, considering frequency, severity, and overall impact on interview outcomes. Compile this information into a concise, easily digestible format and append it to a Google Doc titled 'Data Engineer Pitfalls,' ensuring clear headings, bullet points, and hyperlinks as necessary."""
+84.0,"From my Google Tasks, find all tasks due this week. If two tasks are due on the same day, prioritize the one linked to my work project over personal tasks and schedule it earlier in the day on my Google Calendar.",Google Task,Google Calendar,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Utilize the Google Tasks API and Google Calendar API integration to identify all tasks with due dates this week. 
+
+1. Filter tasks according to the current week (Monday to Sunday based on the current system date).
+2. Determine the priority of each task by verifying if it is linked to a specific work project (as identified in existing project management tools or relevant metadata).
+3. If multiple tasks are due on the same day, prioritize tasks linked to the work project over personal tasks, and ensure such prioritized tasks are scheduled earlier in the day (ideally within the first few hours of the workday, 8:00 am to 10:00 am) on Google Calendar. 
+4. Verify that no overlapping scheduling occurs for these prioritized tasks.
+5. Output the updated Google Calendar with the optimized schedule, including task names, start times, durations (if applicable), and relevant project links."
+85.0,"From my saved recipes on AllRecipes, check which ones I can cook this week based on the ingredients I already have in my pantry. Recommend only recipes where at least 80% of ingredients are available, and generate a grocery list for the missing ones.",AllRecipes,My Pantry Tracker,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step. Given my access to the following datasets: (1) my saved recipes on AllRecipes and (2) my available pantry ingredients, optimize the following prompt: 
+
+1. Identify and shortlist recipes from my saved collection on AllRecipes where at least 80% of the required ingredients are already available in my pantry.
+2. For the shortlisted recipes, generate a list of missing ingredients required to complete each dish.
+3. Sort and prioritize the list of missing ingredients by their relevance to the shortlisted recipes and any possible substitutes or alternatives I might already have in my pantry or can easily acquire.
+4. Lastly, generate a concise grocery list containing only the essential items not already available in my pantry, necessary for cooking the selected recipes this week."
+86.0,"Use the top Canva template to create a LinkedIn banner image. Add the details based on LinkedIn, then upload it as the LinkedIn banner.",Linkedin,Canva,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Design a professional LinkedIn banner image by selecting and customizing a high-contrast, visually appealing template from Canva's recommended collection, specifically tailored for LinkedIn platforms. Include essential details such as a company name, job title, or profile headline, ensuring they are clear and readable. Finally, upload the created banner image to the LinkedIn account as the primary banner image, following LinkedIn's recommended dimensions and formatting requirements."
+87.0,Analyse the top 10 Medium articles with the highest reviews on Data Science this month. Extract trending tools or techniques and log them in a Notion knowledge base.,Notion,Medium,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"""Develop a report analyzing the top 10 Medium articles on Data Science with the highest review ratings within the current month. The report should identify and extract trending tools and techniques mentioned in these articles. Please document the findings in a structured format and log the extracted information in a Notion knowledge base, ensuring accurate categorization and up-to-date relevance. Think step-by-step."""
+88.0,"Create a 5 minute graduation highlight video from the Graduation Day folder. Trim unnecessary shots and pauses, add inspirational music, insert text overlays for graduate names and include a slow-motion moment of cap toss. Export in 1080p MP4 for Instagram.",Final Cut Pro,,Design & Creativity,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step to produce a high-quality, 5-minute graduation highlight video from the 'Graduation Day' folder. The video should be optimized for Instagram export in 1080p MP4 format. Please adhere to the following constraints:
+
+1. Trim unnecessary shots and pauses to maintain an engaging pace.
+2. Select and add inspirational music that is royalty-free.
+3. Include text overlays with graduate names, ensuring easy readability.
+4. Incorporate a slow-motion moment of the cap toss for added impact.
+
+Key Technical Requirements:
+
+- Export file format: 1080p MP4
+- Export resolution: 1080p
+- Total video duration: 5 minutes
+- Aspect ratio: [Aspect ratio of the video files in the 'Graduation Day' folder]
+- Audio requirements: Royalty-free inspirational music with a suitable tempo and tone.
+- Additional visual effects: Slow-motion cap toss"""
+89.0,Retrieve all project milestones from Notion's 'Projects' database that are scheduled within the next 30 days and add each as a separate timeline event in Google Calendar.,Google Calendar,Notion,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Develop a program that integrates with Notion's 'Projects' database API to extract and filter project milestones that meet the following criteria: 
+1. The 'Due Date' field is within the next 30 days from the current date.
+2. The milestone is marked as a 'project milestone.'
+ 
+Next, using the extracted milestones, create a series of new events in Google Calendar's API with the following parameters:
+1. Event title and description: Mirror the 'Milestone Name' and 'Description' fields from the Notion database entry.
+2. Event start time: Use the 'Due Date' field as the start time for each event.
+3. Event end time: Assume the duration for each event is 1 day (24 hours).
+ 
+Implement API key authentication for both Notion and Google Calendar to securely access their respective APIs. Include clear documentation on authentication, API endpoint usage, and any potential error handling mechanisms to ensure smooth integration."
+90.0,Build two dashboards: one showing sales by region and one showing profit by product category using the Global Superstore 2016 dataset.,Kaggle,Power BI,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a data visualization strategy to create two comprehensive dashboards utilizing the 'Global Superstore 2016' dataset. The first dashboard should include interactive visualizations to display sales figures grouped by geographic region, allowing users to explore sales trends and variations across different regions. 
+
+The second dashboard should provide a detailed analysis of profit by product category, incorporating bar charts, pie charts, or heatmaps to facilitate comparison between categories and reveal areas of opportunity for increased revenue. The dashboards should be designed to accommodate various user personas, including business stakeholders and data analysts, with clear and intuitive navigation and visualizations that support data-driven decision-making."
+91.0,"Obtain the US Accidents (2016 - 2023) data by Sobhan Moosavi from Kaggle and analyze accident data by state, time, and weather conditions. Create visualizations to identify trends and risk factors.",Tableau,Kaggle,Technology,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: Utilize machine learning and web scraping techniques to obtain the US Accidents (2016-2023) dataset from Kaggle, specifically the dataset curated by Sobhan Moosavi. 
+
+Then, thoroughly analyze the dataset to identify patterns and correlations among accident data by state, time of day/year, and weather conditions. Finally, create a comprehensive set of informative visualizations, such as bar charts, scatter plots, heatmaps, and interactive dashboards, to effectively communicate trends, risk factors, and potential insights for safety improvements. All data analysis, visualizations, and conclusions should be accompanied by clear, concise explanations of the methodologies employed, assumptions made, and limitations of the study."""
+92.0,"Import customer support tickets into Tableau from a SQL database. Categorize tickets by issue type, calculate average resolution time per category, and create a heatmap showing peak ticket hours for operational optimization.",Tableau,SQL,Technology,,,,,,,,,,,,,,,,,,,,,,,,"**Expert Prompt:**
+
+""Design a data integration process to import customer support tickets from a SQL database into Tableau, ensuring seamless data synchronization and efficient analysis. Specifically, the solution must:
+
+1. **Data Import**: Extract customer support tickets from the SQL database and ingest them into Tableau, incorporating the necessary data transformation and quality checks to ensure data accuracy and completeness.
+
+2. **Data Categorization**: Assign tickets to predefined issue categories and apply relevant tags, utilizing Tableau's data modeling capabilities to facilitate effective filtering, grouping, and analysis.
+
+3. **Average Resolution Time Analysis**: Calculate the average resolution time per issue category, considering various time zones and accounting for potential outliers, using a combination of Tableau's statistical functions and data visualization tools.
+
+4. **Heatmap Creation**: Develop a heatmap that visualizes the peak ticket hours across different days of the week and months of the year, highlighting operational bottlenecks and opportunities for resource allocation optimization.
+
+Considerations:
+
+- Comply with existing data governance policies and adhere to SQL database security protocols.
+- Leverage Tableau's data warehousing and Business Intelligence capabilities to ensure scalability and maintainability.
+- Design the system to handle a large volume of incoming tickets without compromising performance or integrity.
+
+**Think step-by-step:** Break down the solution into manageable phases, ensuring each milestone is well-defined and achievable within the desired timeframe, while maintaining flexibility for potential future enhancements and iterations."""
+93.0,Search HuggingFace for the most used sentiment analysis model. fetch any 3 repositories on GitHub implementing models. Summarise results in a Google Doc with pros and cons.,"Huggingface, github",Google Docs,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: 
+
+Identify the top-performing sentiment analysis model from the Hugging Face model hub, considering factors such as accuracy, computational efficiency, and community feedback.
+
+Retrieve the repositories from GitHub that implement and utilize the top-performing sentiment analysis models identified in the first step, prioritizing up-to-date, actively maintained projects with at least three stars and a clear documentation.
+
+Create a comparative analysis of the identified GitHub repositories in a structured format, highlighting the pros and cons of each model, including:
+
+- Model performance metrics
+- Computational resource requirements
+- Training data requirements
+- Code readability and maintainability
+- Community support and engagement
+- Integration complexity with other tools
+
+ Document the results in a Google Doc, including screenshots, links to the GitHub repositories, and a detailed discussion of the advantages and limitations of each sentiment analysis model."
+94.0,"Go through all open issues in the finance-dashboard repo. Add labels: critical, medium, or low depending on severity. Close issues that are duplicates. Assign critical ones to me.",Github,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: Develop a plan to review and optimize the open issues within the finance-dashboard repository. To achieve this, please follow these constraints:
+
+1. Analyze all open issues within the specified repository.
+2. Categorize each issue as 'critical', 'medium', or 'low' based on its severity.
+3. Identify and resolve duplicate issues by closing them.
+4. Assign 'critical' issues to the task assignee (myself, in this instance).
+5. Maintain a clear and transparent tracking system throughout the optimization process.
+
+Please ensure that the optimized issue list meets the provided criteria and is presented in a well-structured and easily maintainable format."""
+95.0,"Identify all Salesforce opportunities closing this quarter with a value over $50,000. If an opportunity has had no activity (Task or Event) in the last 10 days, mark it as 'At Risk.' For each opportunity flagged as 'At Risk,' automatically create a high-priority follow-up Task for the opportunity owner with the subject 'Follow up with client' and a due date in 2 business days. Finally, send me a summary report of all 'At Risk' opportunities, including Opportunity Name, Owner, Amount, Close Date, and Days Since Last Activity.",Salesforce,,Sales & CRM,,,,,,,,,,,,,,,,,,,,,,,,"Here is the rewritten prompt:
+
+**Task:** Develop a Salesforce automation script that identifies opportunities closing this quarter with a value over $50,000. **Constraints:**
+
+* If an opportunity has had no activity (Task or Event) in the last 10 days, it should be flagged as 'At Risk.'
+* For each 'At Risk' opportunity, automatically create a high-priority follow-up Task for the opportunity owner with the subject 'Follow up with client' and a due date in 2 business days.
+* The script should provide a summary report of all 'At Risk' opportunities, including Opportunity Name, Owner, Amount, Close Date, and Days Since Last Activity.
+
+**Requirements:**
+
+* The script should utilize the Salesforce API to retrieve relevant data.
+* The report should be easily exportable and shareable.
+* The follow-up Task should be automatically assigned to the opportunity owner.
+* The due date for the follow-up Task should be calculated based on the current business day.
+
+**Deliverables:**
+
+* A step-by-step script or code that implements the above requirements
+* A detailed explanation of the script's functionality and any assumptions made
+* Sample data and report output for review
+
+**Think step-by-step:** Break down the task into manageable components, such as:
+
+1. Retrieving relevant data from Salesforce.
+2. Identifying opportunities that meet the $50,000 threshold and close this quarter.
+3. Flagging opportunities as 'At Risk' based on activity in the last 10 days.
+4. Creating high-priority follow-up Tasks for 'At Risk' opportunities.
+5. Generating the summary report and exporting it for sharing."
+96.0,"I want something light and fun to watch tonight. On Amazon Prime, recommend a Korean 18+ romantic comedy series released after 2022, with only 1 season and a viewer rating above 7.2. Give priority to titles praised for humor and lead chemistry, confirm English subtitles are available, and add the best option to my Watchlist.",Amazon Prime,,Entertainment,,,,,,,,,,,,,,,,,,,,,,,,"Rewritten Expert Prompt:
+
+""Think step-by-step to provide a tailored recommendation for a light-hearted and engaging Korean romantic comedy series suitable for mature audiences (18+), accessible on Amazon Prime, released after 2022, and meeting the following criteria:
+
+- The series should be a standalone season with a limited episode count (ideally 1 season).
+- It must have garnered a minimum viewer rating of 7.2 on Amazon Prime.
+- Give priority to titles that are widely praised for their exceptional humor and strong lead chemistry.
+- Ensure English subtitles are available for ease of viewing.
+- Based on these criteria, recommend the top series choice and add it to my Amazon Prime Watchlist."""
+97.0,"In project_analysis.ipynb, clear all existing outputs from every cell. Restart the kernel and execute all cells sequentially from top to bottom. Verify that execution finishes without errors and that all plots, tables, and printed outputs render correctly. Save the cleaned version as project_analysis_clean.ipynb in the same directory.",Jupyter Notebook,,Technology,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step. 
+
+Here's an optimized and professional version of the given prompt:
+
+""Develop a solution to update and validate the project_analysis.ipynb notebook. Specifically, please implement the following sequence of actions:
+
+1. Clear all existing outputs from every cell within the notebook.
+2. Restart the kernel to ensure a clean execution environment.
+3. Execute all cells sequentially from top to bottom, without skipping any steps.
+4. Confirm that the execution process completes without encountering any errors or exceptions.
+5. Verify that all visual outputs (plots), tabular outputs, and printed outputs are rendered correctly and accurately.
+6. Save the updated and validated notebook as project_analysis_clean.ipynb in the same directory as the original file.
+
+Please provide a concise and step-by-step procedure to accomplish this task."""
+98.0,Collect all comments added in the last 7 days across 'logo' board and compile them into a single document.,Trello,,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a comprehensive process for retrieving and compiling all comments added in the last 7 days across the 'logo' board into a single, organized document, adhering to the following constraints: 
+
+- Utilize standard data retrieval and compilation tools and methodologies.
+- Ensure the compiled document contains all relevant comment metadata, including date, user information, and content.
+- Format the document for easy readability, using clear headings and sections where necessary.
+- Validate the document's accuracy and completeness to guarantee that all required comments are included from the specified timeframe.
+- Deliver a final document in a widely accepted file format (e.g., Microsoft Word, PDF) by [Specific Deadline]."
+99.0,"Scan the Marketing Campaigns project in Asana and extract tasks tagged Content Draft. If the task has no Google Docs link attached, add a subtask titled Attach Draft Link.",Asana,,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step to develop an automated workflow: Extract and list all tasks tagged 'Content Draft' within the 'Marketing Campaigns' project on Asana. For each task lacking a Google Docs link, create a subtask titled 'Attach Draft Link' to prompt for the missing attachment."""
+100.0,"In my Notion workspace, look at my Personal Goals database. Cross-check tasks tagged under Fitness and Work with my Calendar database for the next 2 weeks. If any fitness tasks overlap with work deadlines by more than 2 hours, reschedule the fitness task to the nearest free morning slot within the same week. Create a summary page titled Adjusted Goals  This Week that shows the rescheduled fitness tasks alongside my top 3 work priorities.",Notion,,Productivity / Task Management,,,,,,,,,,,,,,,,,,,,,,,,"Rewritten Expert Prompt: 
+
+""Develop a customized workflow to optimize my 'Personal Goals' database in Notion by integrating with the Calendar database. Specifically, for the next 2 weeks, implement the following logic:
+
+1. Identify tasks tagged under 'Fitness' and 'Work' in the 'Personal Goals' database.
+2. Conduct a cross-check with the Calendar database to determine any overlapping tasks between 'Fitness' and 'Work' deadlines.
+3. If any such overlap exceeds 2 hours, reschedule the fitness task to the nearest available free morning slot within the same week, while minimizing disruptions to existing commitments.
+
+Create a new summary page titled 'Adjusted Goals â This Week' that displays the rescheduled fitness tasks alongside my top 3 priority work tasks, derived from the Calendar database. Ensure the summary page is easily accessible and maintainable within the Notion workspace."""
+101.0,"On Uber Eats, find one restaurant that offers both vegetarian and non-vegetarian options for 3 people with a rating above 4.3. Keep under $15 per person. Pick a light, flavorful veg dish (curry/wrap/salad) and a protein-rich non-veg dish (chicken/fish/lamb). Split items evenly and add to cart.",Uber Eats,,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"""Develop a strategic dining solution for a group of three individuals on the Uber Eats platform. Constraints:
+
+- Restaurant offers both vegetarian and non-vegetarian options.
+- Minimum rating: 4.3.
+- Total per person: $15 or less.
+- Choose:
+  - One vegetarian dish (preferably a light and flavorful option, e.g., curry, wrap, or salad).
+  - One non-vegetarian dish (preferably high in protein, e.g., chicken, fish, or lamb).
+- Ensure even distribution of items.
+- Add the selected dishes to the cart.
+Think step-by-step."""
+102.0,"I'm lactose intolerant but want to enjoy milky and creamy desserts. Please find 5 lactose-free alternatives from locally owned restaurants, ensure they represent different cuisines and add them to my cart.",Uber Eats,,Food & Restaurants,,,,,,,,,,,,,,,,,,,,,,,,"""Provide a list of 5 lactose-free dessert options, each from a locally owned restaurant, and representative of distinct international cuisines, including at least one option from each of the following categories: Asian, Mediterranean, Latin American, European, and Middle Eastern. 
+
+Assuming locally owned establishments have a physical presence within a 10-mile radius, and leveraging online ordering or dine-in capabilities, add these dessert options to a virtual shopping cart, considering the following constraints:
+
+- Desserts must be lactose-free or offer a lactose-free alternative.
+- Restaurants should be independently owned and locally operated.
+- Options must align with international cuisines (as specified above).
+- Availability and accessibility should be verified for both online ordering and/or dine-in purposes.
+- Shopping cart should accommodate a minimum of 5 dessert options, with variety and uniqueness being prioritized.
+
+Think step-by-step."""
+103.0,"Im looking to rent a furnished townhouse in Denver, CO, for under $2,600 per month. It should have 3 bedrooms and 2 bathrooms, with at least 1,400 square feet of space. I'll move in on October 1, 2025, and the property should be located near a high school.",Zillow,,Real Estate,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step to identify potential townhouse rentals that meet the following specifications:
+
+Develop a list of key requirements:
+- Location: Denver, CO
+- Rental period: Available for move-in on October 1, 2025
+- Price: Under $2,600 per month
+- Space: Minimum 1,400 square feet
+- Layout: 3 bedrooms and 2 bathrooms
+- Proximity: Located near a high school
+- Amenities: Furnished property
+
+Using relevant real estate platforms and databases, identify available listings that match these criteria."
+104.0,"Election coverage feels like gossip, and I need proof for tomorrows editorial meeting. Collect 25 recent US election stories from NYT, CNN, Fox News, and Washington Post, tag them as policy, scandal, or polls, then build a Google Slides deck with a category chart and 23 sample headlines per category.",,,,,,,,,,,,,,,,,,,,,,,,,,,"Think step-by-step: Develop a data-driven presentation to enhance election coverage analysis. Given the constraints below, create an informative and engaging report for tomorrow's editorial meeting:
+
+Task Specifications:
+- Collect and analyze 25 recent US election news articles from reputable sources: 
+  1. The New York Times (NYT)
+  2. CNN
+  3. Fox News
+  4. The Washington Post
+- Categorize each article as 'policy,' 'scandal,' or 'polls' based on the primary subject matter.
+- Organize the collected data to create a comprehensive Google Slides deck.
+Required Deck Components:
+- A category chart illustrating the distribution of articles across 'policy,' 'scandal,' and 'polls' categories.
+- For each category, include 2-3 representative sample headlines to facilitate quick understanding of the corresponding issues.
+- Ensure the analysis is based on recent US election news articles published within the last week (or the most up-to-date information available).
+- Limit the scope to these four sources in order to maintain a comparative analysis within the specified domain."
+105.0,"Collect the top 10 questions people asked this month on remote work productivity from Reddit and Quora. Summarise answers into a structured Google Doc guide, then auto-draft a Gmail outreach email with questions and answers.",,,,,,,,,,,,,,,,,,,,,,,,,,,"Here's the optimized prompt:
+
+""Develop an algorithm to:
+ 
+1. Collect the top 10 most frequently asked questions on remote work productivity from both Reddit and Quora for the current month.
+ 
+2. Analyze and condense answers to these questions into a structured, easily navigable Google Doc guide that provides actionable information and solutions.
+ 
+3. Using natural language processing, auto-draft a comprehensive Gmail outreach email template that includes the collected questions and their corresponding answers. The email should have the following characteristics: 
+- A clear subject line that outlines the purpose of the email.
+- A professional greeting and introduction.
+- A brief summary of key takeaways.
+- A call-to-action that encourages the recipient to engage with the content.
+- Proper formatting and readability.
+
+Think step-by-step, ensuring each task is completed before moving on to the next one, while also meeting the following constraints:
+- The guide and email should be concise and focused on the essential information.
+- The language used in both the guide and email should be clear, concise, and free of technical jargon.
+- The guide and email should be optimized for accessibility and readability across different devices and screen sizes."""
+106.0,"Im looking for a rental home in the 80016 area near Denver, and my budget is under $2,500 a month. I usually check Zillow first, but if the same house appears on Realtor.com for a lower price or if Realtor.com offers a similar, cheaper option, save that.",Zillow,Realtor.com,Real Estate,,,,,,,,,,,,,,,,,,,,,,,,"**Optimize Rental Home Searching and Comparison across Zillow and Realtor.com:**
+
+Think step-by-step. Create a comprehensive list of available rental homes in the 80016 zip code in Denver, considering the following constraints:
+
+- Budget: $2,500 per month or less
+- Primary comparison platforms: Zillow and Realtor.com
+- Criteria for selection:
+  1. If the same house appears on Realtor.com at a lower price than on Zillow, consider it for preference.
+  2. If Realtor.com does not offer the same house but offers a comparable, cheaper alternative to a house found on Zillow, consider it for further exploration.
+- Output: Generate a prioritized list of rental options, including relevant property details and price comparisons across both platforms."
+107.0,"Collect the top 50 most shared news articles today across politics, business, and technology from Google News. Extract headlines, authors, and publication dates. Summarize each into 23 bullet points, then group by theme in a Notion table.",Google News,Notion,,,,,,,,,,,,,,,,,,,,,,,,,"""Develop a comprehensive report comprising the top 50 most shared news articles across three categories: politics, business, and technology, sourced from Google News, dated for today. 
+
+Extract the following information for each article:
+
+1. Headline
+2. Author
+3. Publication date
+
+Condense each article into a concise summary of 2-3 bullet points, highlighting key information and salient points.
+
+Organize the summarized content into a structured Notion table, categorizing by theme. Ensure that themes are discernible and logically consistent across the 50 articles.
+
+Deliver the report in a clear, easily reproducible format that can be easily exported from Notion.
+
+Think step-by-step."""
+108.0,"I am planning to launch a new smartwatch, monitor and analyze top posts and comments on r/wearables, r/smartwatch, r/fitness, and r/technology to identify top-requested features, recurring complaints, emerging trends, competitor weaknesses, and influential users, while documenting all insights, sentiment analysis, and keyword trends in Notion to guide product design, feature prioritization, marketing strategy, and early adopter engagement.",Reddit,,,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: Conduct a comprehensive social media listening analysis on the subreddits r/wearables, r/smartwatch, r/fitness, and r/technology to:
+
+1. Identify and categorize top posts and comments by sentiment, sentiment score, and keyword frequency.
+2. Analyze user requests, complaints, and emerging trends to determine top-requested features, product weaknesses, and competitor gaps.
+3. Profile influential users and key opinion leaders to inform early adopter engagement and advocacy strategies.
+4. Document all insights, sentiment analysis, and keyword trends in a Notion database for easy reference and reporting.
+
+Constraints:
+- Utilize a minimum of 5 reputable tools or APIs for data collection and analysis.
+- Apply consistent formatting and tagging for organized data storage.
+- Provide regular progress updates and insights via a weekly report to stakeholders.
+- Deliver a comprehensive report with actionable recommendations for product design, feature prioritization, marketing strategy, and early adopter engagement within 6 weeks from project commencement."""
+109.0,"Looking to rent an entire house in the 80231 area near Denver under $3,000 per month, with at least 1,600 square feet of living space. Check Realtor.com, Apartments.com, and Trulia. Compare the listings based on which property offers the most facilities, such as a garage, backyard, in-unit laundry, furnished options, or proximity to schools and public transport and save the house that provides the best verified facilities within my budget.", Apartments.com and Trulia,Realtor.com,Real Estate,,,,,,,,,,,,,,,,,,,,,,,,"**Expert Prompt**
+
+To accurately determine the most suitable rental house in the 80231 area near Denver within a budget of $3,000 per month, please consider the following criteria:
+
+1. Property type: Whole-house rentals only
+2. Location: 80231 area near Denver
+3. Living space: Minimum 1,600 square feet
+4. Rental budget: $3,000 per month or less
+5. Research sources: Utilize data from Realtor.com, Apartments.com, and Trulia
+6. Key amenities: Compare listings based on the following facilities:
+	* Garage
+	* Backyard/outdoor space
+	* In-unit laundry
+	* Furnished options
+	* Proximity to schools
+	* Proximity to public transportation
+7. Evaluation criteria: Prioritize listings based on the quantity and type of amenities offered, ensuring that the selected rental meets the specified budget and living space requirements.
+8. Selection process: Determine the property that provides the best balance of amenities within the allocated budget, and verify the accuracy of these amenities through credible sources.
+
+**Think Step-by-Step**
+
+Please provide a step-by-step analysis, including:
+
+1. A list of top rental house matches within the specified criteria
+2. A comparison of amenities for each top match
+3. A detailed evaluation of amenities based on the specified criteria
+4. A recommendation for the best rental house option that satisfies the given requirements."
+110.0,"I am evaluating investment opportunities, monitor discussions on r/startups, r/investing, and r/technology to detect trending industries, emerging products, and user reception, documenting insights in OneNote so I can identify high-potential startups, assess market viability, and make informed investment decisions.",Reddit,,,,,,,,,,,,,,,,,,,,,,,,,,"""Think step-by-step: 
+
+Develop an optimized strategy for monitoring online startup and investment discussions on the subreddits r/startups, r/investing, and r/technology, focusing on detecting trending industries, emerging products, and user reception trends. 
+
+The goal is to generate actionable insights that can be used to:
+
+1. Identify high-potential startup companies with significant market viability.
+2. Assess the long-term market potential and feasibility of investment opportunities.
+3. Compile and document findings in OneNote to facilitate informed investment decisions.
+
+In this task, please consider the following constraints:
+- Monitor and analyze online discussions within these specified subreddits.
+- Use publicly available information to minimize biases and maintain objectivity.
+- Ensure that the generated insights prioritize emerging product adoption, market viability, and user reception trends.
+- Provide a step-by-step approach to implementing this strategy, including any necessary tools, techniques, and key performance indicators for evaluation."""
